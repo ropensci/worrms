@@ -1,0 +1,44 @@
+http_interactions:
+- request:
+    method: GET
+    uri: https://www.marinespecies.org/rest/AphiaIDByName/Crex%20crex?marine_only=false
+  response:
+    status: 200
+    headers:
+      status: 'HTTP/2 200 '
+      content-type: application/json
+    body:
+      string: '416690'
+  recorded_at: 2026-12-26 10:36:07
+- request:
+    method: GET
+    uri: https://www.marinespecies.org/rest/AphiaIDByName/Crex%20crex?marine_only=false
+  response:
+    status: 200
+    headers:
+      status: 'HTTP/2 200 '
+      content-type: application/json
+    body:
+      string: '416690'
+  recorded_at: 2026-12-26 10:36:07
+- request:
+    method: GET
+    uri: https://www.marinespecies.org/rest/AphiaIDByName/Crex%20crex?marine_only=true
+  response:
+    status: 204
+    headers:
+      status: 'HTTP/2 204 '
+    body:
+      raw_gzip: eJwBAAD//wAAAAE=
+  recorded_at: 2026-12-26 10:36:07
+- request:
+    method: GET
+    uri: https://www.marinespecies.org/rest/AphiaIDByName/Crex%20crex?marine_only=true
+  response:
+    status: 204
+    headers:
+      status: 'HTTP/2 204 '
+    body:
+      raw_gzip: eJwBAAD//wAAAAE=
+  recorded_at: 2026-12-26 10:36:08
+recorded_with: VCR-vcr/2.1.0

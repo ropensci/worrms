@@ -1,6 +1,12 @@
 wm_GET <- function(url, query = list(), on_error = stop, ...) {
   cli <- crul::HttpClient$new(url = url, opts = list(...))
   temp <- cli$get(query = query)
+  # AphiaIDByName returns -999 when a name has multiple matches.
+  if (temp$status_code == 206 && basename(dirname(url)) == "AphiaIDByName") {
+    on_error(sprintf("(206) Multiple matches for %s. Use wm_records_name() to inspect them.",
+                     basename(url)), call. = FALSE)
+    return(tibble::tibble())
+  }
   if (temp$status_code > 201) {
     on_error(sprintf("(%s) %s - %s", temp$status_code, temp$status_http()$message,
       basename(url)), call. = FALSE)
@@ -78,7 +84,8 @@ run_bind <- function(id, fun, ...) {
 id_name <- function(id, name) {
   if (!xor(is.null(id), is.null(name))) stop("use only one of 'id' or 'name'")
   if (!is.null(name)) {
-    unlist(lapply(name, safe_wm_name2id), FALSE)
+    # Keep the server default for name lookups inside other functions.
+    unlist(lapply(name, safe_wm_name2id, marine_only = NULL), FALSE)
   } else {
     id
   }

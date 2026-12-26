@@ -43,3 +43,25 @@ test_that("wm_name2id_ fails well", {
   expect_error(wm_name2id_(44444), "name must be of class")
   expect_warning(wm_name2id_("asdfafasdfs"), "\\(204\\) No Content")
 })
+
+test_that("wm_name2id can look up non-marine names", {
+  vcr::use_cassette("wm_name2id_non_marine", {
+    expect_equal(wm_name2id("Crex crex"), 416690L)
+    expect_equal(wm_name2id_("Crex crex", marine_only = FALSE),
+                 list("Crex crex" = 416690L))
+    expect_error(wm_name2id("Crex crex", marine_only = TRUE), "204")
+    expect_warning(ids <- wm_name2id_("Crex crex", marine_only = TRUE), "204")
+    expect_length(ids, 0)
+  })
+  expect_error(wm_name2id("Crex crex", marine_only = 1), "must be of class")
+  expect_error(wm_name2id("Crex crex", marine_only = c(TRUE, FALSE)), "length 1")
+})
+
+test_that("ambiguous names never return -999 as an AphiaID", {
+  vcr::use_cassette("wm_name2id_ambiguous", {
+    expect_error(wm_name2id("Leucophaeus"), "Multiple matches.*Leucophaeus")
+    expect_warning(ids <- wm_name2id_(c("Leucophaeus", "Gadus morhua")),
+                   "Multiple matches.*Leucophaeus")
+    expect_equal(ids, list("Gadus morhua" = 126436L))
+  })
+})

@@ -1,0 +1,35 @@
+http_interactions:
+- request:
+    method: GET
+    uri: https://www.marinespecies.org/rest/AphiaIDByName/Leucophaeus?marine_only=false
+  response:
+    status: 206
+    headers:
+      status: 'HTTP/2 206 '
+      content-type: application/json
+    body:
+      string: '-999'
+  recorded_at: 2026-12-26 10:36:08
+- request:
+    method: GET
+    uri: https://www.marinespecies.org/rest/AphiaIDByName/Leucophaeus?marine_only=false
+  response:
+    status: 206
+    headers:
+      status: 'HTTP/2 206 '
+      content-type: application/json
+    body:
+      string: '-999'
+  recorded_at: 2026-12-26 10:36:08
+- request:
+    method: GET
+    uri: https://www.marinespecies.org/rest/AphiaIDByName/Gadus%20morhua?marine_only=false
+  response:
+    status: 200
+    headers:
+      status: 'HTTP/2 200 '
+      content-type: application/json
+    body:
+      string: '126436'
+  recorded_at: 2026-12-26 10:36:09
+recorded_with: VCR-vcr/2.1.0

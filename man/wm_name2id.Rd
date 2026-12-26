@@ -5,14 +5,17 @@
 \alias{wm_name2id_}
 \title{Get AphiaID from a taxonomic name}
 \usage{
-wm_name2id(name, ...)
+wm_name2id(name, marine_only = FALSE, ...)
 
-wm_name2id_(name, ...)
+wm_name2id_(name, marine_only = FALSE, ...)
 }
 \arguments{
 \item{name}{(character) a taxonomic name, required. For
 \code{wm_name2id} must be \code{length(name) == 1}, but for \code{wm_name2id_}
 can be \code{length(name) >= 1}}
+
+\item{marine_only}{(logical) restrict results to marine taxa. The default
+\code{FALSE} includes non-marine taxa registered in WoRMS.}
 
 \item{...}{named curl options. see \code{curl::curl_options}}
 }
@@ -22,6 +25,11 @@ a list, named by the input names
 }
 \description{
 Get AphiaID from a taxonomic name
+}
+\details{
+If several records match a name, \code{wm_name2id()} raises an error.
+\code{wm_name2id_()} warns and skips that name. Use \code{\link[=wm_records_name]{wm_records_name()}} to
+inspect the matches.
 }
 \section{Singular vs. plural}{
 
@@ -38,7 +46,8 @@ parse output by your inputs.
 
 \examples{
 \dontrun{
-wm_name2id(name = "Rhincodon")
+wm_name2id(name = "Rhincodon", marine_only = TRUE)
+wm_name2id(name = "Crex crex")
 wm_name2id_(name = c("Rhincodon", "Gadus morhua"))
 }
 }
