@@ -5,12 +5,14 @@
 \title{Get records for one or more taxonomic name(s) using
 the TAXAMATCH fuzzy matching algorithm}
 \usage{
-wm_records_taxamatch(name, marine_only = TRUE, ...)
+wm_records_taxamatch(name, marine_only = TRUE, extant_only = TRUE, ...)
 }
 \arguments{
 \item{name}{(character) taxon name. required.}
 
 \item{marine_only}{(logical) marine only or not. default: \code{TRUE}}
+
+\item{extant_only}{(logical) extant only or not. default: \code{TRUE}}
 
 \item{...}{named curl options. see \code{curl::curl_options}}
 }
@@ -38,5 +40,6 @@ as this function already accepts many names
 \dontrun{
 wm_records_taxamatch(name = 'Leucophaeus')
 wm_records_taxamatch(name = c('Leucophaeus', 'Coryphaena'))
+wm_records_taxamatch(name = 'Acropora alvarezi', extant_only = FALSE)
 }
 }

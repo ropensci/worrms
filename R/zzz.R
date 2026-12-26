@@ -81,11 +81,12 @@ run_bind <- function(id, fun, ...) {
   )))
 }
 
-id_name <- function(id, name) {
+id_name <- function(id, name, extant_only = NULL) {
   if (!xor(is.null(id), is.null(name))) stop("use only one of 'id' or 'name'")
   if (!is.null(name)) {
     # Keep the server default for name lookups inside other functions.
-    unlist(lapply(name, safe_wm_name2id, marine_only = NULL), FALSE)
+    unlist(lapply(name, safe_wm_name2id, marine_only = NULL,
+                  extant_only = extant_only), FALSE)
   } else {
     id
   }

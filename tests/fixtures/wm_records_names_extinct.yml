@@ -1,0 +1,58 @@
+http_interactions:
+- request:
+    method: GET
+    uri: https://www.marinespecies.org/rest/AphiaRecordsByNames?marine_only=true&extant_only=false&scientificnames%5B%5D=Acropora+alvarezi
+  response:
+    status: 200
+    headers:
+      status: 'HTTP/2 200 '
+      date: Sat, 26 Dec 2026 16:18:05 GMT
+      server: Apache/2.4.72 (Win64) mod_log_rotate/1.02
+      content-security-policy: upgrade-insecure-requests; script-src * 'unsafe-inline'
+        'unsafe-eval' blob:; object-src *; frame-ancestors 'self' www.vliz.be vliz.be
+        form.vliz.be www.omes-monitoring.be omes-monitoring.be;
+      cross-origin-opener-policy: same-origin
+      strict-transport-security: max-age=31536000
+      x-content-type-options: nosniff
+      referrer-policy: no-referrer-when-downgrade
+      access-control-allow-origin: '*'
+      access-control-allow-headers: X-Requested-With, Content-Type, Accept, Origin,
+        Authorization
+      access-control-allow-methods: GET, POST, OPTIONS
+      content-length: '979'
+      content-type: application/json
+      set-cookie: vliz_webc=vliz_webc1; path=/
+    body:
+      string: '[[{"AphiaID":863506,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863506","scientificname":"Acropora
+        alvarezi","authority":"Wallace, 2008","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":863506,"valid_name":"Acropora
+        alvarezi","valid_authority":"Wallace, 2008","parentNameUsageID":205469,"originalNameUsageID":863506,"kingdom":"Animalia","phylum":"Cnidaria","class":"Hexacorallia","order":"Scleractinia","family":"Acroporidae","genus":"Acropora","citation":"Hoeksema,
+        B. W.; Cairns, S.; Samimi-Namin, K. (2026). World List of Scleractinia. Acropora
+        alvarezi Wallace, 2008&nbsp;&#8224;. Accessed through: World Register of Marine
+        Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863506
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:863506","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2015-11-22T17:30:27.120Z"}]]'
+  recorded_at: 2026-12-26 16:18:05
+- request:
+    method: GET
+    uri: https://www.marinespecies.org/rest/AphiaRecordsByNames?marine_only=true&extant_only=true&scientificnames%5B%5D=Acropora+alvarezi
+  response:
+    status: 204
+    headers:
+      status: 'HTTP/2 204 '
+      date: Sat, 26 Dec 2026 16:18:05 GMT
+      server: Apache/2.4.72 (Win64) mod_log_rotate/1.02
+      content-security-policy: upgrade-insecure-requests; script-src * 'unsafe-inline'
+        'unsafe-eval' blob:; object-src *; frame-ancestors 'self' www.vliz.be vliz.be
+        form.vliz.be www.omes-monitoring.be omes-monitoring.be;
+      cross-origin-opener-policy: same-origin
+      strict-transport-security: max-age=31536000
+      x-content-type-options: nosniff
+      referrer-policy: no-referrer-when-downgrade
+      access-control-allow-origin: '*'
+      access-control-allow-headers: X-Requested-With, Content-Type, Accept, Origin,
+        Authorization
+      access-control-allow-methods: GET, POST, OPTIONS
+      set-cookie: vliz_webc=vliz_webc2; path=/
+    body:
+      raw_gzip: eJwBAAD//wAAAAE=
+  recorded_at: 2026-12-26 16:18:16
+recorded_with: VCR-vcr/2.1.0

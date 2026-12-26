@@ -1,7 +1,7 @@
 http_interactions:
 - request:
     method: get
-    uri: https://www.marinespecies.org/rest/AphiaIDByName/Rhincodon?marine_only=false
+    uri: https://www.marinespecies.org/rest/AphiaIDByName/Rhincodon?marine_only=false&extant_only=true
     body:
       encoding: ''
       string: ''

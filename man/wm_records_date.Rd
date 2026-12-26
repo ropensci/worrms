@@ -9,6 +9,7 @@ wm_records_date(
   end_date = NULL,
   marine_only = TRUE,
   offset = 1,
+  extant_only = TRUE,
   ...
 )
 }
@@ -20,6 +21,8 @@ wm_records_date(
 \item{marine_only}{(logical) marine only or not. default: \code{TRUE}}
 
 \item{offset}{(integer) record to start at. default: 1}
+
+\item{extant_only}{(logical) extant only or not. default: \code{TRUE}}
 
 \item{...}{named curl options. see \code{curl::curl_options}}
 }

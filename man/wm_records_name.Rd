@@ -4,7 +4,14 @@
 \alias{wm_records_name}
 \title{Get records by single name, optional fuzzy matching}
 \usage{
-wm_records_name(name, fuzzy = TRUE, marine_only = TRUE, offset = 1, ...)
+wm_records_name(
+  name,
+  fuzzy = TRUE,
+  marine_only = TRUE,
+  offset = 1,
+  extant_only = TRUE,
+  ...
+)
 }
 \arguments{
 \item{name}{(character) a taxonomic name, required.}
@@ -14,6 +21,8 @@ wm_records_name(name, fuzzy = TRUE, marine_only = TRUE, offset = 1, ...)
 \item{marine_only}{(logical) marine only or not. default: \code{TRUE}}
 
 \item{offset}{(integer) record to start at. default: 1}
+
+\item{extant_only}{(logical) extant only or not. default: \code{TRUE}}
 
 \item{...}{named curl options. see \code{curl::curl_options}}
 }
@@ -43,5 +52,6 @@ wm_records_name(name = 'Leucophaeus', fuzzy = FALSE)
 wm_records_name(name = 'Leucophaeus', marine_only = FALSE)
 wm_records_name(name = 'Platanista', marine_only = FALSE)
 wm_records_name(name = 'Platanista', marine_only = FALSE, offset = 5)
+wm_records_name(name = 'Acropora alvarezi', extant_only = FALSE)
 }
 }

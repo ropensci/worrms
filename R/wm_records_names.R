@@ -3,6 +3,7 @@
 #' @export
 #' @param name (character) one or more taxonomic names.
 #' @param marine_only (logical) marine only or not. default: `TRUE`
+#' @param extant_only (logical) extant only or not. default: `TRUE`
 #' @template curl
 #' @template record_fields
 #' @note there is no underscore method like other functions in this package
@@ -11,6 +12,7 @@
 #' @examples \dontrun{
 #' wm_records_names(name = 'Leucophaeus scoresbii')
 #' wm_records_names(name = c('Leucophaeus scoresbii', 'Coryphaena'))
+#' wm_records_names(name = 'Acropora alvarezi', extant_only = FALSE)
 #'
 #' # Compare the genus recorded for a synonym with its accepted genus.
 #' synonym <- wm_records_names("Gadus aeglefinus")[[1]]
@@ -18,11 +20,16 @@
 #' accepted <- wm_record(synonym$valid_AphiaID)
 #' accepted$genus  # Melanogrammus
 #' }
-wm_records_names <- function(name, marine_only = TRUE, ...) {
+wm_records_names <- function(name, marine_only = TRUE, extant_only = TRUE, ...) {
   assert(name, "character")
   assert(marine_only, "logical")
+  assert(extant_only, "logical")
+  assert_len(extant_only, 1)
 
-  args <- cc(list(marine_only = as_log(marine_only)))
+  args <- cc(list(
+    marine_only = as_log(marine_only),
+    extant_only = as_log(extant_only)
+  ))
   args <- c(args,
             stats::setNames(as.list(name),
                             rep('scientificnames[]',

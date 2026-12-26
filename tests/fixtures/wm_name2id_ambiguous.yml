@@ -1,7 +1,7 @@
 http_interactions:
 - request:
     method: GET
-    uri: https://www.marinespecies.org/rest/AphiaIDByName/Leucophaeus?marine_only=false
+    uri: https://www.marinespecies.org/rest/AphiaIDByName/Leucophaeus?marine_only=false&extant_only=true
   response:
     status: 206
     headers:
@@ -12,7 +12,7 @@ http_interactions:
   recorded_at: 2026-12-26 10:36:08
 - request:
     method: GET
-    uri: https://www.marinespecies.org/rest/AphiaIDByName/Leucophaeus?marine_only=false
+    uri: https://www.marinespecies.org/rest/AphiaIDByName/Leucophaeus?marine_only=false&extant_only=true
   response:
     status: 206
     headers:
@@ -23,7 +23,7 @@ http_interactions:
   recorded_at: 2026-12-26 10:36:08
 - request:
     method: GET
-    uri: https://www.marinespecies.org/rest/AphiaIDByName/Gadus%20morhua?marine_only=false
+    uri: https://www.marinespecies.org/rest/AphiaIDByName/Gadus%20morhua?marine_only=false&extant_only=true
   response:
     status: 200
     headers:

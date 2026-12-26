@@ -65,3 +65,16 @@ test_that("ambiguous names never return -999 as an AphiaID", {
     expect_equal(ids, list("Gadus morhua" = 126436L))
   })
 })
+
+test_that("wm_name2id can look up extinct names when extant_only = FALSE", {
+  vcr::use_cassette("wm_name2id_extinct", {
+    expect_equal(wm_name2id("Acropora alvarezi", extant_only = FALSE), 863506L)
+    expect_equal(wm_name2id_("Acropora alvarezi", extant_only = FALSE),
+                 list("Acropora alvarezi" = 863506L))
+    expect_error(wm_name2id("Acropora alvarezi"), "204")
+    expect_warning(ids <- wm_name2id_("Acropora alvarezi", extant_only = TRUE), "204")
+    expect_length(ids, 0)
+  })
+  expect_error(wm_name2id("Acropora alvarezi", extant_only = 1), "must be of class")
+  expect_error(wm_name2id("Acropora alvarezi", extant_only = c(TRUE, FALSE)), "length 1")
+})

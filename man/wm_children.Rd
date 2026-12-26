@@ -5,9 +5,16 @@
 \alias{wm_children_}
 \title{Get children for an AphiaID}
 \usage{
-wm_children(id, marine_only = TRUE, offset = 1, ...)
+wm_children(id, marine_only = TRUE, offset = 1, extant_only = TRUE, ...)
 
-wm_children_(id = NULL, name = NULL, marine_only = TRUE, offset = 1, ...)
+wm_children_(
+  id = NULL,
+  name = NULL,
+  marine_only = TRUE,
+  offset = 1,
+  extant_only = TRUE,
+  ...
+)
 }
 \arguments{
 \item{id}{(numeric/integer) an AphiaID. For \code{wm_children} it's
@@ -17,6 +24,8 @@ optional and can be \code{length(id) >= 1}}
 \item{marine_only}{(logical) marine only or not. default: \code{TRUE}}
 
 \item{offset}{(integer) record to start at. default: 1}
+
+\item{extant_only}{(logical) extant only or not. default: \code{TRUE}}
 
 \item{...}{named curl options. see \code{curl::curl_options}}
 
@@ -48,6 +57,7 @@ wm_children(343613)
 wm_children(id = 105706)
 wm_children(id = 105706, FALSE)
 wm_children(id = 105706, offset = 5)
+wm_children(id = 1504240, extant_only = FALSE)
 
 # plural version, via id or name
 wm_children_(id = c(105706, 343613))
