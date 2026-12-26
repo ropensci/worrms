@@ -1,16 +1,20 @@
 #' Get complete AphiaRecord for an AphiaID
 #'
 #' @export
-#' @param id (numeric/integer) one or more AphiaIDs.
+#' @param id (numeric/integer) 1 to 50 AphiaIDs per request.
 #' @param name (character) taxonomic names for the deprecated `wm_record_`.
 #' @template curl
 #' @template record_fields
 #' @return A tibble of WoRMS records. The deprecated `wm_record_` returns
 #' a named list of results.
-#' @note `wm_record()` accepts multiple IDs directly.
 #' @examples \dontrun{
 #' wm_record(id = 105706)
-#' wm_record(id = c(105706, 126436))
+#' ids <- c(105706, 126436)
+#' wm_record(id = ids)
+#'
+#' # For longer vectors, split the IDs into batches of up to 50.
+#' batches <- split(ids, ceiling(seq_along(ids) / 50))
+#' records <- do.call(rbind, lapply(batches, wm_record))
 #' }
 wm_record <- function(id, ...) {
   assert(id, c("numeric", "integer"))
