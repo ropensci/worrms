@@ -10,41 +10,34 @@ wm_record(id, ...)
 wm_record_(id = NULL, name = NULL, ...)
 }
 \arguments{
-\item{id}{(numeric/integer) an AphiaID. For \code{wm_record} it's
-required and must be \code{length(id) == 1}, for \code{wm_record_} it's
-optional and can be \code{length(id) >= 1}}
+\item{id}{(numeric/integer) one or more AphiaIDs.}
 
 \item{...}{named curl options. see \code{curl::curl_options}}
 
-\item{name}{(character) one or more taxonomic names. optional}
+\item{name}{(character) taxonomic names for the deprecated \code{wm_record_}.}
 }
 \value{
-A named list. When using underscore method, each output is named
-by the input ID, and can be separated by the list names
+A tibble of WoRMS records. The deprecated \code{wm_record_} returns
+a named list of results.
 }
 \description{
 Get complete AphiaRecord for an AphiaID
 }
+\details{
+Each row describes the WoRMS record identified by \code{AphiaID}. The
+\code{scientificname}, \code{authority}, \code{status} and classification columns
+(\code{kingdom} through \code{genus}) describe that record.
+
+For a synonym, \code{valid_AphiaID}, \code{valid_name} and \code{valid_authority} identify
+the accepted name. Its classification can differ. To look up the accepted
+classification, pass \code{valid_AphiaID} to \code{\link[=wm_record]{wm_record()}}.
+}
 \note{
-\code{wm_record_} is defunct, \code{wm_record} can do plural requests now
+\code{wm_record()} accepts multiple IDs directly.
 }
-\section{Singular vs. plural}{
-
-Of the two sister functions, the one without the underscore is the original
-function that wraps the relavant WoRMS API method - and only accepts
-one thing (i.e., name or AphiaID) per request.
-
-The sister function with the underscore at the end is the plural version,
-accepting more than one input. Internally this function loops over
-the non-underscore method, and labels output (whether it's a list or
-data.frame rows) with the input names or IDs so that you can easily
-parse output by your inputs.
-}
-
 \examples{
 \dontrun{
 wm_record(id = 105706)
 wm_record(id = c(105706, 126436))
-wm_record_(id = c(105706, 126436))
 }
 }

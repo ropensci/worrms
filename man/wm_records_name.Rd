@@ -23,6 +23,15 @@ A tibble/data.frame
 \description{
 Get records by single name, optional fuzzy matching
 }
+\details{
+Each row describes the WoRMS record identified by \code{AphiaID}. The
+\code{scientificname}, \code{authority}, \code{status} and classification columns
+(\code{kingdom} through \code{genus}) describe that record.
+
+For a synonym, \code{valid_AphiaID}, \code{valid_name} and \code{valid_authority} identify
+the accepted name. Its classification can differ. To look up the accepted
+classification, pass \code{valid_AphiaID} to \code{\link[=wm_record]{wm_record()}}.
+}
 \note{
 there is no underscore method like other functions in this package
 as there is already a plural version: \code{\link[=wm_records_names]{wm_records_names()}}

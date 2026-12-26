@@ -5,9 +5,10 @@
 #' @param name (character) taxon name. required.
 #' @param marine_only (logical) marine only or not. default: `TRUE`
 #' @template curl
+#' @template record_fields
 #' @note there is no underscore method like other functions in this package
 #' as this function already accepts many names
-#' @return A list of tibble's/data.frame's, one for each of the input names
+#' @return A list of tibbles, one per input name.
 #' @examples \dontrun{
 #' wm_records_taxamatch(name = 'Leucophaeus')
 #' wm_records_taxamatch(name = c('Leucophaeus', 'Coryphaena'))

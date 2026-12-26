@@ -1,19 +1,16 @@
 #' Get complete AphiaRecord for an AphiaID
 #'
 #' @export
-#' @param id (numeric/integer) an AphiaID. For `wm_record` it's
-#' required and must be `length(id) == 1`, for `wm_record_` it's
-#' optional and can be `length(id) >= 1`
-#' @param name (character) one or more taxonomic names. optional
+#' @param id (numeric/integer) one or more AphiaIDs.
+#' @param name (character) taxonomic names for the deprecated `wm_record_`.
 #' @template curl
-#' @template plural
-#' @return A named list. When using underscore method, each output is named
-#' by the input ID, and can be separated by the list names
-#' @note `wm_record_` is defunct, `wm_record` can do plural requests now
+#' @template record_fields
+#' @return A tibble of WoRMS records. The deprecated `wm_record_` returns
+#' a named list of results.
+#' @note `wm_record()` accepts multiple IDs directly.
 #' @examples \dontrun{
 #' wm_record(id = 105706)
 #' wm_record(id = c(105706, 126436))
-#' wm_record_(id = c(105706, 126436))
 #' }
 wm_record <- function(id, ...) {
   assert(id, c("numeric", "integer"))

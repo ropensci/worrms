@@ -6,6 +6,7 @@
 #' @param marine_only (logical) marine only or not. default: `TRUE`
 #' @param offset (integer) record to start at. default: 1
 #' @template curl
+#' @template record_fields
 #' @note there is no underscore method like other functions in this package
 #' as there is already a plural version: [wm_records_names()]
 #' @return A tibble/data.frame
