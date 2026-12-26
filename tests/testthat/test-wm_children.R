@@ -25,6 +25,34 @@ test_that("wm_children - marine_only usage works", {
   })
 })
 
+test_that("wm_children - extant_only usage works", {
+  vcr::use_cassette("wm_children_extinct", {
+    aa <- wm_children(id = 1504240, extant_only = FALSE)
+    expect_is(aa, "tbl_df")
+    expect_gt(NROW(aa), 0)
+    expect_true(all(aa$isExtinct == 1L))
+    expect_error(wm_children(id = 1504240), "204")
+    expect_error(wm_children(id = 1504240, extant_only = TRUE), "204")
+
+    bb <- wm_children_(id = 1504240, extant_only = FALSE)
+    expect_is(bb, "tbl_df")
+    expect_gt(NROW(bb), 0)
+
+    cc <- wm_children_(name = "Megalodon", extant_only = FALSE)
+    expect_is(cc, "tbl_df")
+    expect_gt(NROW(cc), 0)
+    expect_true(all(cc$isExtinct == 1L))
+  })
+  expect_error(wm_children(id = 1504240, extant_only = 5),
+               "extant_only must be of class logical")
+  expect_error(wm_children(id = 1504240, extant_only = c(TRUE, FALSE)),
+               "extant_only must be of length 1")
+  expect_error(wm_children_(name = "Megalodon", extant_only = 5),
+               "extant_only must be of class logical")
+  expect_error(wm_children_(name = "Megalodon", extant_only = c(TRUE, FALSE)),
+               "extant_only must be of length 1")
+})
+
 test_that("wm_children - offset parameter works", {
   vcr::use_cassette("wm_children_offset", {
     off1 <- wm_children(id = 105706, offset = 1)

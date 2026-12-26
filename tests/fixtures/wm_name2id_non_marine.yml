@@ -1,7 +1,7 @@
 http_interactions:
 - request:
     method: GET
-    uri: https://www.marinespecies.org/rest/AphiaIDByName/Crex%20crex?marine_only=false
+    uri: https://www.marinespecies.org/rest/AphiaIDByName/Crex%20crex?marine_only=false&extant_only=true
   response:
     status: 200
     headers:
@@ -12,7 +12,7 @@ http_interactions:
   recorded_at: 2026-12-26 10:36:07
 - request:
     method: GET
-    uri: https://www.marinespecies.org/rest/AphiaIDByName/Crex%20crex?marine_only=false
+    uri: https://www.marinespecies.org/rest/AphiaIDByName/Crex%20crex?marine_only=false&extant_only=true
   response:
     status: 200
     headers:
@@ -23,7 +23,7 @@ http_interactions:
   recorded_at: 2026-12-26 10:36:07
 - request:
     method: GET
-    uri: https://www.marinespecies.org/rest/AphiaIDByName/Crex%20crex?marine_only=true
+    uri: https://www.marinespecies.org/rest/AphiaIDByName/Crex%20crex?marine_only=true&extant_only=true
   response:
     status: 204
     headers:
@@ -33,7 +33,7 @@ http_interactions:
   recorded_at: 2026-12-26 10:36:07
 - request:
     method: GET
-    uri: https://www.marinespecies.org/rest/AphiaIDByName/Crex%20crex?marine_only=true
+    uri: https://www.marinespecies.org/rest/AphiaIDByName/Crex%20crex?marine_only=true&extant_only=true
   response:
     status: 204
     headers:

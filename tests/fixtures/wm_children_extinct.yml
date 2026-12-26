@@ -1,0 +1,727 @@
+http_interactions:
+- request:
+    method: GET
+    uri: https://www.marinespecies.org/rest/AphiaChildrenByAphiaID/1504240?marine_only=true&offset=1&extant_only=false
+  response:
+    status: 200
+    headers:
+      status: 'HTTP/2 200 '
+      date: Sat, 26 Dec 2026 16:34:08 GMT
+      server: Apache/2.4.72 (Win64) mod_log_rotate/1.02
+      content-security-policy: upgrade-insecure-requests; script-src * 'unsafe-inline'
+        'unsafe-eval' blob:; object-src *; frame-ancestors 'self' www.vliz.be vliz.be
+        form.vliz.be www.omes-monitoring.be omes-monitoring.be;
+      cross-origin-opener-policy: same-origin
+      strict-transport-security: max-age=31536000
+      x-content-type-options: nosniff
+      referrer-policy: no-referrer-when-downgrade
+      access-control-allow-origin: '*'
+      access-control-allow-headers: X-Requested-With, Content-Type, Accept, Origin,
+        Authorization
+      access-control-allow-methods: GET, POST, OPTIONS
+      content-type: application/json
+      set-cookie: vliz_webc=vliz_webc1; path=/
+    body:
+      string: '[{"AphiaID":1640721,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1640721","scientificname":"Megalodon
+        (Megalodon)","authority":"J. De C. Sowerby, 1827","status":"superseded rank","unacceptreason":null,"taxonRankID":190,"rank":"Subgenus","valid_AphiaID":1504240,"valid_name":"Megalodon","valid_authority":"J.
+        De C. Sowerby, 1827","parentNameUsageID":1504240,"originalNameUsageID":1504240,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon (Megalodon) J. De C. Sowerby, 1827&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1640721
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1640721","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2025-10-21T08:01:32.627Z"},{"AphiaID":1604064,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604064","scientificname":"Megalodon
+        (Neomegalodon)","authority":"G\u00fcmbel, 1862","status":"superseded rank","unacceptreason":null,"taxonRankID":190,"rank":"Subgenus","valid_AphiaID":889803,"valid_name":"Neomegalodon","valid_authority":"G\u00fcmbel,
+        1862","parentNameUsageID":1504240,"originalNameUsageID":1604064,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon (Neomegalodon) G\u00fcmbel, 1862&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604064
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604064","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2025-10-21T08:01:32.627Z"},{"AphiaID":1604066,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604066","scientificname":"Megalodon
+        (Pachymegalodon)","authority":"G\u00fcmbel, 1862","status":"superseded rank","unacceptreason":null,"taxonRankID":190,"rank":"Subgenus","valid_AphiaID":873175,"valid_name":"Pachymegalodon","valid_authority":"G\u00fcmbel,
+        1862","parentNameUsageID":1504240,"originalNameUsageID":1604066,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon (Pachymegalodon) G\u00fcmbel, 1862&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604066
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604066","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2025-04-11T15:21:28.543Z"},{"AphiaID":1507407,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507407","scientificname":"Megalodon
+        angustus","authority":"G. Boehm, 1884","status":"unassessed","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":null,"valid_name":null,"valid_authority":null,"parentNameUsageID":1504240,"originalNameUsageID":1507407,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon angustus G. Boehm, 1884&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507407
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1507407","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2021-04-25T20:46:12.190Z"},{"AphiaID":1762401,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1762401","scientificname":"Megalodon
+        antiqua","authority":"(A. d''Orbigny, 1839)","status":"unassessed","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":null,"valid_name":null,"valid_authority":null,"parentNameUsageID":1504240,"originalNameUsageID":932531,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon antiqua (A. d''Orbigny, 1839)&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1762401
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1762401","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2024-07-26T11:45:40.040Z"},{"AphiaID":1797719,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1797719","scientificname":"Megalodon
+        bipartitus","authority":"F. A. Roemer, 1844","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1797718,"valid_name":"Goniophora
+        bipartita","valid_authority":"(F. A. Roemer, 1844)","parentNameUsageID":1504240,"originalNameUsageID":1797719,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon bipartitus F. A. Roemer, 1844&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1797719
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1797719","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2025-02-11T14:23:02.370Z"},{"AphiaID":1609055,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1609055","scientificname":"Megalodon
+        canadensis","authority":"Shimer, 1926","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1609054,"valid_name":"Triadomegalodon
+        canadensis","valid_authority":"(Shimer, 1926)","parentNameUsageID":1504240,"originalNameUsageID":1609055,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon canadensis Shimer, 1926&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1609055
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1609055","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-30T11:05:41.870Z"},{"AphiaID":1643707,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1643707","scientificname":"Megalodon
+        carinthiacum","authority":"(Bou\u00e9, 1835)","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1640411,"valid_name":"Physocardia
+        carinthiaca","valid_authority":"(Bou\u00e9, 1835)","parentNameUsageID":1504240,"originalNameUsageID":1640412,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon carinthiacum (Bou\u00e9, 1835)&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1643707
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1643707","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2023-02-23T11:59:30.580Z"},{"AphiaID":1604889,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604889","scientificname":"Megalodon
+        cassianus","authority":"R. Hoernes, 1876","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1346709,"valid_name":"Triadomegalodon
+        cassianus","valid_authority":"(R. Hoernes, 1876)","parentNameUsageID":1504240,"originalNameUsageID":1604889,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon cassianus R. Hoernes, 1876&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604889
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604889","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2023-07-20T13:54:12.890Z"},{"AphiaID":1504242,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1504242","scientificname":"Megalodon
+        cucullatus","authority":"J. De C. Sowerby, 1827","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1504242,"valid_name":"Megalodon
+        cucullatus","valid_authority":"J. De C. Sowerby, 1827","parentNameUsageID":1504240,"originalNameUsageID":1504242,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon cucullatus J. De C. Sowerby, 1827&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1504242
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1504242","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2021-04-09T19:00:50.673Z"},{"AphiaID":1507227,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507227","scientificname":"Megalodon
+        cultridens","authority":"Bittner, 1899","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1418332,"valid_name":"Rhaetomegalodon
+        cultridens","valid_authority":"(Bittner, 1899)","parentNameUsageID":1504240,"originalNameUsageID":1507227,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon cultridens Bittner, 1899&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507227
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1507227","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-06T07:49:34.407Z"},{"AphiaID":1892175,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1892175","scientificname":"Megalodon
+        cuneus","authority":"Tommasi, 1890","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1892172,"valid_name":"Neomegalodon
+        cuneus","valid_authority":"(Tommasi, 1890)","parentNameUsageID":1504240,"originalNameUsageID":1892175,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon cuneus Tommasi, 1890&nbsp;&#8224;. Accessed
+        through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1892175
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1892175","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2026-05-20T15:31:01.327Z"},{"AphiaID":1604882,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604882","scientificname":"Megalodon
+        damesi","authority":"R. Hoernes, 1876","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1346710,"valid_name":"Triadomegalodon
+        damesi","valid_authority":"(R. Hoernes, 1876)","parentNameUsageID":1504240,"originalNameUsageID":1604882,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon damesi R. Hoernes, 1876&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604882
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604882","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2023-07-20T13:54:12.890Z"},{"AphiaID":1895420,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1895420","scientificname":"Megalodon
+        elongatus","authority":"F. A. Roemer, 1843","status":"unassessed","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":null,"valid_name":null,"valid_authority":null,"parentNameUsageID":1504240,"originalNameUsageID":1895420,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon elongatus F. A. Roemer, 1843&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1895420
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1895420","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2026-06-05T14:32:03.390Z"},{"AphiaID":1552380,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1552380","scientificname":"Megalodon
+        globularis","authority":"Trechmann, 1918","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1550917,"valid_name":"Mysidioptera
+        globularis","valid_authority":"(Trechmann, 1918)","parentNameUsageID":1504240,"originalNameUsageID":1552380,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon globularis Trechmann, 1918&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1552380
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1552380","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2023-02-19T08:17:34.593Z"},{"AphiaID":1604535,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604535","scientificname":"Megalodon
+        gryphoides","authority":"G\u00fcmbel, 1861","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1604534,"valid_name":"Triadomegalodon
+        gryphoides","valid_authority":"(G\u00fcmbel, 1861)","parentNameUsageID":1504240,"originalNameUsageID":1604535,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon gryphoides G\u00fcmbel, 1861&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604535
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604535","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-10T07:24:59.733Z"},{"AphiaID":1640705,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1640705","scientificname":"Megalodon
+        hispanicus","authority":"Wurm, 1913","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1640703,"valid_name":"Neomegalodon
+        hispanicus","valid_authority":"(Wurm, 1913)","parentNameUsageID":1504240,"originalNameUsageID":1640705,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon hispanicus Wurm, 1913&nbsp;&#8224;. Accessed
+        through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1640705
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1640705","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2023-02-20T08:34:17.947Z"},{"AphiaID":1507225,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507225","scientificname":"Megalodon
+        klipsteinii","authority":"Bittner, 1895","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1481838,"valid_name":"Neomegalodon
+        klipsteinii","valid_authority":"(Bittner, 1895)","parentNameUsageID":1504240,"originalNameUsageID":1507225,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon klipsteinii Bittner, 1895&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507225
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1507225","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-06T07:49:34.407Z"},{"AphiaID":1507228,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507228","scientificname":"Megalodon
+        ladakhensis","authority":"Bittner, 1899","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1418253,"valid_name":"Triadomegalodon
+        ladakhensis","valid_authority":"(Bittner, 1899)","parentNameUsageID":1504240,"originalNameUsageID":1507228,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon ladakhensis Bittner, 1899&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507228
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1507228","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-06T07:49:34.407Z"},{"AphiaID":1640706,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1640706","scientificname":"Megalodon
+        malladae","authority":"Wurm, 1913","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1640704,"valid_name":"Neomegalodon
+        malladae","valid_authority":"(Wurm, 1913)","parentNameUsageID":1504240,"originalNameUsageID":1640706,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon malladae Wurm, 1913&nbsp;&#8224;. Accessed
+        through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1640706
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1640706","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2023-02-20T08:34:17.947Z"},{"AphiaID":1604884,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604884","scientificname":"Megalodon
+        mojsvari","authority":"R. Hoernes, 1876","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1346711,"valid_name":"Triadomegalodon
+        mojsvari","valid_authority":"(R. Hoernes, 1876)","parentNameUsageID":1504240,"originalNameUsageID":1604884,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon mojsvari R. Hoernes, 1876&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604884
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604884","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2023-07-20T13:54:12.890Z"},{"AphiaID":1899070,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1899070","scientificname":"Megalodon
+        obliquus","authority":"Whidborne, 1889","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1899069,"valid_name":"Goniophora
+        obliqua","valid_authority":"(Whidborne, 1889)","parentNameUsageID":1504240,"originalNameUsageID":1899070,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon obliquus Whidborne, 1889&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1899070
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1899070","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2026-07-02T13:46:56.680Z"},{"AphiaID":1507408,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507408","scientificname":"Megalodon
+        ovatus","authority":"G. Boehm, 1884","status":"unassessed","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":null,"valid_name":null,"valid_authority":null,"parentNameUsageID":1504240,"originalNameUsageID":1507408,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon ovatus G. Boehm, 1884&nbsp;&#8224;. Accessed
+        through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507408
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1507408","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2021-04-25T20:46:12.190Z"},{"AphiaID":1892174,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1892174","scientificname":"Megalodon
+        pinellii","authority":"Tommasi, 1890","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1892173,"valid_name":"Neomegalodon
+        pinellii","valid_authority":"(Tommasi, 1890)","parentNameUsageID":1504240,"originalNameUsageID":1892174,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon pinellii Tommasi, 1890&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1892174
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1892174","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2026-05-20T15:31:01.327Z"},{"AphiaID":1604517,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604517","scientificname":"Megalodon
+        poolei","authority":"J. B\u00f6hm, 1904","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1481841,"valid_name":"Neomegalodon
+        poolei","valid_authority":"(J. B\u00f6hm, 1904)","parentNameUsageID":1504240,"originalNameUsageID":1604517,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon poolei J. B\u00f6hm, 1904&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604517
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604517","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-10T07:24:59.733Z"},{"AphiaID":1507409,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507409","scientificname":"Megalodon
+        protractus","authority":"G. Boehm, 1884","status":"unassessed","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":null,"valid_name":null,"valid_authority":null,"parentNameUsageID":1504240,"originalNameUsageID":1507409,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon protractus G. Boehm, 1884&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507409
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1507409","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2021-04-25T20:46:12.190Z"},{"AphiaID":1604726,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604726","scientificname":"Megalodon
+        rostratiforme","authority":"Krumbeck, 1913","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1604727,"valid_name":"Neomegalodon
+        rostratiformis","valid_authority":"(Krumbeck, 1913)","parentNameUsageID":1504240,"originalNameUsageID":1604726,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon rostratiforme Krumbeck, 1913&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604726
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604726","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-11T07:29:14.130Z"},{"AphiaID":1604520,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604520","scientificname":"Megalodon
+        rotundatus","authority":"J. B\u00f6hm, 1904","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1481843,"valid_name":"Neomegalodon
+        rotundatus","valid_authority":"(J. B\u00f6hm, 1904)","parentNameUsageID":1504240,"originalNameUsageID":1604520,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon rotundatus J. B\u00f6hm, 1904&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604520
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604520","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-10T07:24:59.733Z"},{"AphiaID":1605145,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1605145","scientificname":"Megalodon
+        seccoi","authority":"Parona, 1888","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1481856,"valid_name":"Neomegalodon
+        seccoi","valid_authority":"(Parona, 1888)","parentNameUsageID":1504240,"originalNameUsageID":1605145,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon seccoi Parona, 1888&nbsp;&#8224;. Accessed
+        through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1605145
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1605145","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-12T19:35:32.220Z"},{"AphiaID":1604885,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604885","scientificname":"Megalodon
+        stoppani","authority":"R. Hoernes, 1876","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1481857,"valid_name":"Neomegalodon
+        stoppani","valid_authority":"(R. Hoernes, 1876)","parentNameUsageID":1504240,"originalNameUsageID":1604885,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon stoppani R. Hoernes, 1876&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604885
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604885","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2023-07-20T13:54:12.890Z"},{"AphiaID":1604683,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604683","scientificname":"Megalodon
+        subcolumbella","authority":"Koken, 1913","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1481849,"valid_name":"Neomegalodon
+        subcolumbellus","valid_authority":"(Koken, 1913)","parentNameUsageID":1504240,"originalNameUsageID":1604683,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon subcolumbella Koken, 1913&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604683
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604683","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-10T17:02:50.567Z"},{"AphiaID":1896099,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1896099","scientificname":"Megalodon
+        suboblongus","authority":"de Verneuil, 1845","status":"taxon inquirendum","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1896099,"valid_name":"Megalodon
+        suboblongus","valid_authority":"de Verneuil, 1845","parentNameUsageID":1504240,"originalNameUsageID":1896099,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon suboblongus de Verneuil, 1845&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1896099
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1896099","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2026-06-11T06:41:37.027Z"},{"AphiaID":1899111,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1899111","scientificname":"Megalodon
+        suborbicularis","authority":"F. A. Roemer, 1855","status":"unassessed","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":null,"valid_name":null,"valid_authority":null,"parentNameUsageID":1504240,"originalNameUsageID":1899111,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon suborbicularis F. A. Roemer, 1855&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1899111
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1899111","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2026-07-03T04:47:46.107Z"},{"AphiaID":1604420,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604420","scientificname":"Megalodon
+        subtriqueter","authority":"Fiedler, 1904","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1604419,"valid_name":"Neomegalodon
+        triqueter subtriqueter","valid_authority":"(Fiedler, 1904)","parentNameUsageID":1504240,"originalNameUsageID":1604420,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon subtriqueter Fiedler, 1904&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604420
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604420","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-10T07:24:59.733Z"},{"AphiaID":1892325,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1892325","scientificname":"Megalodon
+        thuringicus","authority":"Tegetmeyer, 1876","status":"unassessed","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":null,"valid_name":null,"valid_authority":null,"parentNameUsageID":1504240,"originalNameUsageID":1892325,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon thuringicus Tegetmeyer, 1876&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1892325
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1892325","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2026-05-21T10:49:25.117Z"},{"AphiaID":1604887,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604887","scientificname":"Megalodon
+        tofanae","authority":"R. Hoernes, 1876","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1346715,"valid_name":"Triadomegalodon
+        tofanae","valid_authority":"(R. Hoernes, 1876)","parentNameUsageID":1504240,"originalNameUsageID":1604887,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon tofanae R. Hoernes, 1876&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604887
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604887","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-11T19:50:39.517Z"},{"AphiaID":1616613,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1616613","scientificname":"Megalodon
+        tommasii","authority":"Repossi, 1904","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1616617,"valid_name":"Neomegalodon
+        tommasii","valid_authority":"(Repossi, 1904)","parentNameUsageID":1504240,"originalNameUsageID":1616613,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon tommasii Repossi, 1904&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1616613
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1616613","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-12-19T14:49:00.500Z"},{"AphiaID":1554977,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1554977","scientificname":"Megalodon
+        tongrenensis","authority":"Chen & Z.-M. Zhang, 1979","status":"unassessed","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":null,"valid_name":null,"valid_authority":null,"parentNameUsageID":1504240,"originalNameUsageID":1554977,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon tongrenensis Chen & Z.-M. Zhang, 1979&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1554977
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1554977","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2021-12-29T10:51:35.627Z"},{"AphiaID":1507404,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507404","scientificname":"Megalodon
+        triqueter","authority":"(Wulfen, 1793)","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1507403,"valid_name":"Neomegalodon
+        triqueter","valid_authority":"(Wulfen, 1793)","parentNameUsageID":1504240,"originalNameUsageID":1507402,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon triqueter (Wulfen, 1793)&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507404
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1507404","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2023-02-19T08:17:34.593Z"},{"AphiaID":1713369,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1713369","scientificname":"Megalodon
+        yanceyi","authority":"Nakazawa, 2002","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1713369,"valid_name":"Megalodon
+        yanceyi","valid_authority":"Nakazawa, 2002","parentNameUsageID":1504240,"originalNameUsageID":1892323,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon yanceyi Nakazawa, 2002&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1713369
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1713369","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2026-05-21T10:49:25.117Z"}]'
+  recorded_at: 2026-12-26 16:34:08
+- request:
+    method: GET
+    uri: https://www.marinespecies.org/rest/AphiaChildrenByAphiaID/1504240?marine_only=true&offset=1&extant_only=true
+  response:
+    status: 204
+    headers:
+      status: 'HTTP/2 204 '
+      date: Sat, 26 Dec 2026 16:34:08 GMT
+      server: Apache/2.4.72 (Win64) mod_log_rotate/1.02
+      content-security-policy: upgrade-insecure-requests; script-src * 'unsafe-inline'
+        'unsafe-eval' blob:; object-src *; frame-ancestors 'self' www.vliz.be vliz.be
+        form.vliz.be www.omes-monitoring.be omes-monitoring.be;
+      cross-origin-opener-policy: same-origin
+      strict-transport-security: max-age=31536000
+      x-content-type-options: nosniff
+      referrer-policy: no-referrer-when-downgrade
+      access-control-allow-origin: '*'
+      access-control-allow-headers: X-Requested-With, Content-Type, Accept, Origin,
+        Authorization
+      access-control-allow-methods: GET, POST, OPTIONS
+      set-cookie: vliz_webc=vliz_webc2; path=/
+    body:
+      raw_gzip: eJwBAAD//wAAAAE=
+  recorded_at: 2026-12-26 16:34:10
+- request:
+    method: GET
+    uri: https://www.marinespecies.org/rest/AphiaChildrenByAphiaID/1504240?marine_only=true&offset=1&extant_only=true
+  response:
+    status: 204
+    headers:
+      status: 'HTTP/2 204 '
+      date: Sat, 26 Dec 2026 16:34:10 GMT
+      server: Apache/2.4.72 (Win64) mod_log_rotate/1.02
+      content-security-policy: upgrade-insecure-requests; script-src * 'unsafe-inline'
+        'unsafe-eval' blob:; object-src *; frame-ancestors 'self' www.vliz.be vliz.be
+        form.vliz.be www.omes-monitoring.be omes-monitoring.be;
+      cross-origin-opener-policy: same-origin
+      strict-transport-security: max-age=31536000
+      x-content-type-options: nosniff
+      referrer-policy: no-referrer-when-downgrade
+      access-control-allow-origin: '*'
+      access-control-allow-headers: X-Requested-With, Content-Type, Accept, Origin,
+        Authorization
+      access-control-allow-methods: GET, POST, OPTIONS
+      set-cookie: vliz_webc=vliz_webc2; path=/
+    body:
+      raw_gzip: eJwBAAD//wAAAAE=
+  recorded_at: 2026-12-26 16:34:10
+- request:
+    method: GET
+    uri: https://www.marinespecies.org/rest/AphiaChildrenByAphiaID/1504240?marine_only=true&offset=1&extant_only=false
+  response:
+    status: 200
+    headers:
+      status: 'HTTP/2 200 '
+      date: Sat, 26 Dec 2026 16:34:10 GMT
+      server: Apache/2.4.72 (Win64) mod_log_rotate/1.02
+      content-security-policy: upgrade-insecure-requests; script-src * 'unsafe-inline'
+        'unsafe-eval' blob:; object-src *; frame-ancestors 'self' www.vliz.be vliz.be
+        form.vliz.be www.omes-monitoring.be omes-monitoring.be;
+      cross-origin-opener-policy: same-origin
+      strict-transport-security: max-age=31536000
+      x-content-type-options: nosniff
+      referrer-policy: no-referrer-when-downgrade
+      access-control-allow-origin: '*'
+      access-control-allow-headers: X-Requested-With, Content-Type, Accept, Origin,
+        Authorization
+      access-control-allow-methods: GET, POST, OPTIONS
+      content-type: application/json
+      set-cookie: vliz_webc=vliz_webc1; path=/
+    body:
+      string: '[{"AphiaID":1640721,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1640721","scientificname":"Megalodon
+        (Megalodon)","authority":"J. De C. Sowerby, 1827","status":"superseded rank","unacceptreason":null,"taxonRankID":190,"rank":"Subgenus","valid_AphiaID":1504240,"valid_name":"Megalodon","valid_authority":"J.
+        De C. Sowerby, 1827","parentNameUsageID":1504240,"originalNameUsageID":1504240,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon (Megalodon) J. De C. Sowerby, 1827&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1640721
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1640721","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2025-10-21T08:01:32.627Z"},{"AphiaID":1604064,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604064","scientificname":"Megalodon
+        (Neomegalodon)","authority":"G\u00fcmbel, 1862","status":"superseded rank","unacceptreason":null,"taxonRankID":190,"rank":"Subgenus","valid_AphiaID":889803,"valid_name":"Neomegalodon","valid_authority":"G\u00fcmbel,
+        1862","parentNameUsageID":1504240,"originalNameUsageID":1604064,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon (Neomegalodon) G\u00fcmbel, 1862&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604064
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604064","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2025-10-21T08:01:32.627Z"},{"AphiaID":1604066,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604066","scientificname":"Megalodon
+        (Pachymegalodon)","authority":"G\u00fcmbel, 1862","status":"superseded rank","unacceptreason":null,"taxonRankID":190,"rank":"Subgenus","valid_AphiaID":873175,"valid_name":"Pachymegalodon","valid_authority":"G\u00fcmbel,
+        1862","parentNameUsageID":1504240,"originalNameUsageID":1604066,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon (Pachymegalodon) G\u00fcmbel, 1862&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604066
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604066","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2025-04-11T15:21:28.543Z"},{"AphiaID":1507407,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507407","scientificname":"Megalodon
+        angustus","authority":"G. Boehm, 1884","status":"unassessed","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":null,"valid_name":null,"valid_authority":null,"parentNameUsageID":1504240,"originalNameUsageID":1507407,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon angustus G. Boehm, 1884&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507407
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1507407","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2021-04-25T20:46:12.190Z"},{"AphiaID":1762401,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1762401","scientificname":"Megalodon
+        antiqua","authority":"(A. d''Orbigny, 1839)","status":"unassessed","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":null,"valid_name":null,"valid_authority":null,"parentNameUsageID":1504240,"originalNameUsageID":932531,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon antiqua (A. d''Orbigny, 1839)&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1762401
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1762401","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2024-07-26T11:45:40.040Z"},{"AphiaID":1797719,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1797719","scientificname":"Megalodon
+        bipartitus","authority":"F. A. Roemer, 1844","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1797718,"valid_name":"Goniophora
+        bipartita","valid_authority":"(F. A. Roemer, 1844)","parentNameUsageID":1504240,"originalNameUsageID":1797719,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon bipartitus F. A. Roemer, 1844&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1797719
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1797719","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2025-02-11T14:23:02.370Z"},{"AphiaID":1609055,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1609055","scientificname":"Megalodon
+        canadensis","authority":"Shimer, 1926","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1609054,"valid_name":"Triadomegalodon
+        canadensis","valid_authority":"(Shimer, 1926)","parentNameUsageID":1504240,"originalNameUsageID":1609055,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon canadensis Shimer, 1926&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1609055
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1609055","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-30T11:05:41.870Z"},{"AphiaID":1643707,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1643707","scientificname":"Megalodon
+        carinthiacum","authority":"(Bou\u00e9, 1835)","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1640411,"valid_name":"Physocardia
+        carinthiaca","valid_authority":"(Bou\u00e9, 1835)","parentNameUsageID":1504240,"originalNameUsageID":1640412,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon carinthiacum (Bou\u00e9, 1835)&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1643707
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1643707","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2023-02-23T11:59:30.580Z"},{"AphiaID":1604889,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604889","scientificname":"Megalodon
+        cassianus","authority":"R. Hoernes, 1876","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1346709,"valid_name":"Triadomegalodon
+        cassianus","valid_authority":"(R. Hoernes, 1876)","parentNameUsageID":1504240,"originalNameUsageID":1604889,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon cassianus R. Hoernes, 1876&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604889
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604889","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2023-07-20T13:54:12.890Z"},{"AphiaID":1504242,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1504242","scientificname":"Megalodon
+        cucullatus","authority":"J. De C. Sowerby, 1827","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1504242,"valid_name":"Megalodon
+        cucullatus","valid_authority":"J. De C. Sowerby, 1827","parentNameUsageID":1504240,"originalNameUsageID":1504242,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon cucullatus J. De C. Sowerby, 1827&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1504242
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1504242","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2021-04-09T19:00:50.673Z"},{"AphiaID":1507227,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507227","scientificname":"Megalodon
+        cultridens","authority":"Bittner, 1899","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1418332,"valid_name":"Rhaetomegalodon
+        cultridens","valid_authority":"(Bittner, 1899)","parentNameUsageID":1504240,"originalNameUsageID":1507227,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon cultridens Bittner, 1899&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507227
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1507227","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-06T07:49:34.407Z"},{"AphiaID":1892175,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1892175","scientificname":"Megalodon
+        cuneus","authority":"Tommasi, 1890","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1892172,"valid_name":"Neomegalodon
+        cuneus","valid_authority":"(Tommasi, 1890)","parentNameUsageID":1504240,"originalNameUsageID":1892175,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon cuneus Tommasi, 1890&nbsp;&#8224;. Accessed
+        through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1892175
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1892175","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2026-05-20T15:31:01.327Z"},{"AphiaID":1604882,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604882","scientificname":"Megalodon
+        damesi","authority":"R. Hoernes, 1876","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1346710,"valid_name":"Triadomegalodon
+        damesi","valid_authority":"(R. Hoernes, 1876)","parentNameUsageID":1504240,"originalNameUsageID":1604882,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon damesi R. Hoernes, 1876&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604882
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604882","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2023-07-20T13:54:12.890Z"},{"AphiaID":1895420,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1895420","scientificname":"Megalodon
+        elongatus","authority":"F. A. Roemer, 1843","status":"unassessed","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":null,"valid_name":null,"valid_authority":null,"parentNameUsageID":1504240,"originalNameUsageID":1895420,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon elongatus F. A. Roemer, 1843&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1895420
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1895420","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2026-06-05T14:32:03.390Z"},{"AphiaID":1552380,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1552380","scientificname":"Megalodon
+        globularis","authority":"Trechmann, 1918","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1550917,"valid_name":"Mysidioptera
+        globularis","valid_authority":"(Trechmann, 1918)","parentNameUsageID":1504240,"originalNameUsageID":1552380,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon globularis Trechmann, 1918&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1552380
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1552380","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2023-02-19T08:17:34.593Z"},{"AphiaID":1604535,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604535","scientificname":"Megalodon
+        gryphoides","authority":"G\u00fcmbel, 1861","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1604534,"valid_name":"Triadomegalodon
+        gryphoides","valid_authority":"(G\u00fcmbel, 1861)","parentNameUsageID":1504240,"originalNameUsageID":1604535,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon gryphoides G\u00fcmbel, 1861&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604535
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604535","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-10T07:24:59.733Z"},{"AphiaID":1640705,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1640705","scientificname":"Megalodon
+        hispanicus","authority":"Wurm, 1913","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1640703,"valid_name":"Neomegalodon
+        hispanicus","valid_authority":"(Wurm, 1913)","parentNameUsageID":1504240,"originalNameUsageID":1640705,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon hispanicus Wurm, 1913&nbsp;&#8224;. Accessed
+        through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1640705
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1640705","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2023-02-20T08:34:17.947Z"},{"AphiaID":1507225,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507225","scientificname":"Megalodon
+        klipsteinii","authority":"Bittner, 1895","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1481838,"valid_name":"Neomegalodon
+        klipsteinii","valid_authority":"(Bittner, 1895)","parentNameUsageID":1504240,"originalNameUsageID":1507225,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon klipsteinii Bittner, 1895&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507225
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1507225","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-06T07:49:34.407Z"},{"AphiaID":1507228,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507228","scientificname":"Megalodon
+        ladakhensis","authority":"Bittner, 1899","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1418253,"valid_name":"Triadomegalodon
+        ladakhensis","valid_authority":"(Bittner, 1899)","parentNameUsageID":1504240,"originalNameUsageID":1507228,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon ladakhensis Bittner, 1899&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507228
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1507228","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-06T07:49:34.407Z"},{"AphiaID":1640706,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1640706","scientificname":"Megalodon
+        malladae","authority":"Wurm, 1913","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1640704,"valid_name":"Neomegalodon
+        malladae","valid_authority":"(Wurm, 1913)","parentNameUsageID":1504240,"originalNameUsageID":1640706,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon malladae Wurm, 1913&nbsp;&#8224;. Accessed
+        through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1640706
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1640706","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2023-02-20T08:34:17.947Z"},{"AphiaID":1604884,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604884","scientificname":"Megalodon
+        mojsvari","authority":"R. Hoernes, 1876","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1346711,"valid_name":"Triadomegalodon
+        mojsvari","valid_authority":"(R. Hoernes, 1876)","parentNameUsageID":1504240,"originalNameUsageID":1604884,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon mojsvari R. Hoernes, 1876&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604884
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604884","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2023-07-20T13:54:12.890Z"},{"AphiaID":1899070,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1899070","scientificname":"Megalodon
+        obliquus","authority":"Whidborne, 1889","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1899069,"valid_name":"Goniophora
+        obliqua","valid_authority":"(Whidborne, 1889)","parentNameUsageID":1504240,"originalNameUsageID":1899070,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon obliquus Whidborne, 1889&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1899070
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1899070","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2026-07-02T13:46:56.680Z"},{"AphiaID":1507408,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507408","scientificname":"Megalodon
+        ovatus","authority":"G. Boehm, 1884","status":"unassessed","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":null,"valid_name":null,"valid_authority":null,"parentNameUsageID":1504240,"originalNameUsageID":1507408,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon ovatus G. Boehm, 1884&nbsp;&#8224;. Accessed
+        through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507408
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1507408","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2021-04-25T20:46:12.190Z"},{"AphiaID":1892174,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1892174","scientificname":"Megalodon
+        pinellii","authority":"Tommasi, 1890","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1892173,"valid_name":"Neomegalodon
+        pinellii","valid_authority":"(Tommasi, 1890)","parentNameUsageID":1504240,"originalNameUsageID":1892174,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon pinellii Tommasi, 1890&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1892174
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1892174","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2026-05-20T15:31:01.327Z"},{"AphiaID":1604517,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604517","scientificname":"Megalodon
+        poolei","authority":"J. B\u00f6hm, 1904","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1481841,"valid_name":"Neomegalodon
+        poolei","valid_authority":"(J. B\u00f6hm, 1904)","parentNameUsageID":1504240,"originalNameUsageID":1604517,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon poolei J. B\u00f6hm, 1904&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604517
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604517","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-10T07:24:59.733Z"},{"AphiaID":1507409,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507409","scientificname":"Megalodon
+        protractus","authority":"G. Boehm, 1884","status":"unassessed","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":null,"valid_name":null,"valid_authority":null,"parentNameUsageID":1504240,"originalNameUsageID":1507409,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon protractus G. Boehm, 1884&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507409
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1507409","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2021-04-25T20:46:12.190Z"},{"AphiaID":1604726,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604726","scientificname":"Megalodon
+        rostratiforme","authority":"Krumbeck, 1913","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1604727,"valid_name":"Neomegalodon
+        rostratiformis","valid_authority":"(Krumbeck, 1913)","parentNameUsageID":1504240,"originalNameUsageID":1604726,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon rostratiforme Krumbeck, 1913&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604726
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604726","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-11T07:29:14.130Z"},{"AphiaID":1604520,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604520","scientificname":"Megalodon
+        rotundatus","authority":"J. B\u00f6hm, 1904","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1481843,"valid_name":"Neomegalodon
+        rotundatus","valid_authority":"(J. B\u00f6hm, 1904)","parentNameUsageID":1504240,"originalNameUsageID":1604520,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon rotundatus J. B\u00f6hm, 1904&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604520
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604520","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-10T07:24:59.733Z"},{"AphiaID":1605145,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1605145","scientificname":"Megalodon
+        seccoi","authority":"Parona, 1888","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1481856,"valid_name":"Neomegalodon
+        seccoi","valid_authority":"(Parona, 1888)","parentNameUsageID":1504240,"originalNameUsageID":1605145,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon seccoi Parona, 1888&nbsp;&#8224;. Accessed
+        through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1605145
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1605145","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-12T19:35:32.220Z"},{"AphiaID":1604885,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604885","scientificname":"Megalodon
+        stoppani","authority":"R. Hoernes, 1876","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1481857,"valid_name":"Neomegalodon
+        stoppani","valid_authority":"(R. Hoernes, 1876)","parentNameUsageID":1504240,"originalNameUsageID":1604885,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon stoppani R. Hoernes, 1876&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604885
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604885","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2023-07-20T13:54:12.890Z"},{"AphiaID":1604683,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604683","scientificname":"Megalodon
+        subcolumbella","authority":"Koken, 1913","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1481849,"valid_name":"Neomegalodon
+        subcolumbellus","valid_authority":"(Koken, 1913)","parentNameUsageID":1504240,"originalNameUsageID":1604683,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon subcolumbella Koken, 1913&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604683
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604683","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-10T17:02:50.567Z"},{"AphiaID":1896099,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1896099","scientificname":"Megalodon
+        suboblongus","authority":"de Verneuil, 1845","status":"taxon inquirendum","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1896099,"valid_name":"Megalodon
+        suboblongus","valid_authority":"de Verneuil, 1845","parentNameUsageID":1504240,"originalNameUsageID":1896099,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon suboblongus de Verneuil, 1845&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1896099
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1896099","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2026-06-11T06:41:37.027Z"},{"AphiaID":1899111,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1899111","scientificname":"Megalodon
+        suborbicularis","authority":"F. A. Roemer, 1855","status":"unassessed","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":null,"valid_name":null,"valid_authority":null,"parentNameUsageID":1504240,"originalNameUsageID":1899111,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon suborbicularis F. A. Roemer, 1855&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1899111
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1899111","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2026-07-03T04:47:46.107Z"},{"AphiaID":1604420,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604420","scientificname":"Megalodon
+        subtriqueter","authority":"Fiedler, 1904","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1604419,"valid_name":"Neomegalodon
+        triqueter subtriqueter","valid_authority":"(Fiedler, 1904)","parentNameUsageID":1504240,"originalNameUsageID":1604420,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon subtriqueter Fiedler, 1904&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604420
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604420","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-10T07:24:59.733Z"},{"AphiaID":1892325,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1892325","scientificname":"Megalodon
+        thuringicus","authority":"Tegetmeyer, 1876","status":"unassessed","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":null,"valid_name":null,"valid_authority":null,"parentNameUsageID":1504240,"originalNameUsageID":1892325,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon thuringicus Tegetmeyer, 1876&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1892325
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1892325","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2026-05-21T10:49:25.117Z"},{"AphiaID":1604887,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604887","scientificname":"Megalodon
+        tofanae","authority":"R. Hoernes, 1876","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1346715,"valid_name":"Triadomegalodon
+        tofanae","valid_authority":"(R. Hoernes, 1876)","parentNameUsageID":1504240,"originalNameUsageID":1604887,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon tofanae R. Hoernes, 1876&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604887
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604887","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-11T19:50:39.517Z"},{"AphiaID":1616613,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1616613","scientificname":"Megalodon
+        tommasii","authority":"Repossi, 1904","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1616617,"valid_name":"Neomegalodon
+        tommasii","valid_authority":"(Repossi, 1904)","parentNameUsageID":1504240,"originalNameUsageID":1616613,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon tommasii Repossi, 1904&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1616613
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1616613","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-12-19T14:49:00.500Z"},{"AphiaID":1554977,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1554977","scientificname":"Megalodon
+        tongrenensis","authority":"Chen & Z.-M. Zhang, 1979","status":"unassessed","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":null,"valid_name":null,"valid_authority":null,"parentNameUsageID":1504240,"originalNameUsageID":1554977,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon tongrenensis Chen & Z.-M. Zhang, 1979&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1554977
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1554977","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2021-12-29T10:51:35.627Z"},{"AphiaID":1507404,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507404","scientificname":"Megalodon
+        triqueter","authority":"(Wulfen, 1793)","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1507403,"valid_name":"Neomegalodon
+        triqueter","valid_authority":"(Wulfen, 1793)","parentNameUsageID":1504240,"originalNameUsageID":1507402,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon triqueter (Wulfen, 1793)&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507404
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1507404","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2023-02-19T08:17:34.593Z"},{"AphiaID":1713369,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1713369","scientificname":"Megalodon
+        yanceyi","authority":"Nakazawa, 2002","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1713369,"valid_name":"Megalodon
+        yanceyi","valid_authority":"Nakazawa, 2002","parentNameUsageID":1504240,"originalNameUsageID":1892323,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon yanceyi Nakazawa, 2002&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1713369
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1713369","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2026-05-21T10:49:25.117Z"}]'
+  recorded_at: 2026-12-26 16:34:12
+- request:
+    method: GET
+    uri: https://www.marinespecies.org/rest/AphiaIDByName/Megalodon?extant_only=false
+  response:
+    status: 200
+    headers:
+      status: 'HTTP/2 200 '
+      date: Sat, 26 Dec 2026 16:34:12 GMT
+      server: Apache/2.4.72 (Win64) mod_log_rotate/1.02
+      content-security-policy: upgrade-insecure-requests; script-src * 'unsafe-inline'
+        'unsafe-eval' blob:; object-src *; frame-ancestors 'self' www.vliz.be vliz.be
+        form.vliz.be www.omes-monitoring.be omes-monitoring.be;
+      cross-origin-opener-policy: same-origin
+      strict-transport-security: max-age=31536000
+      x-content-type-options: nosniff
+      referrer-policy: no-referrer-when-downgrade
+      access-control-allow-origin: '*'
+      access-control-allow-headers: X-Requested-With, Content-Type, Accept, Origin,
+        Authorization
+      access-control-allow-methods: GET, POST, OPTIONS
+      content-length: '7'
+      content-type: application/json
+      set-cookie: vliz_webc=vliz_webc2; path=/
+    body:
+      string: '1504240'
+  recorded_at: 2026-12-26 16:34:13
+- request:
+    method: GET
+    uri: https://www.marinespecies.org/rest/AphiaChildrenByAphiaID/1504240?marine_only=true&offset=1&extant_only=false
+  response:
+    status: 200
+    headers:
+      status: 'HTTP/2 200 '
+      date: Sat, 26 Dec 2026 16:34:13 GMT
+      server: Apache/2.4.72 (Win64) mod_log_rotate/1.02
+      content-security-policy: upgrade-insecure-requests; script-src * 'unsafe-inline'
+        'unsafe-eval' blob:; object-src *; frame-ancestors 'self' www.vliz.be vliz.be
+        form.vliz.be www.omes-monitoring.be omes-monitoring.be;
+      cross-origin-opener-policy: same-origin
+      strict-transport-security: max-age=31536000
+      x-content-type-options: nosniff
+      referrer-policy: no-referrer-when-downgrade
+      access-control-allow-origin: '*'
+      access-control-allow-headers: X-Requested-With, Content-Type, Accept, Origin,
+        Authorization
+      access-control-allow-methods: GET, POST, OPTIONS
+      content-type: application/json
+      set-cookie: vliz_webc=vliz_webc1; path=/
+    body:
+      string: '[{"AphiaID":1640721,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1640721","scientificname":"Megalodon
+        (Megalodon)","authority":"J. De C. Sowerby, 1827","status":"superseded rank","unacceptreason":null,"taxonRankID":190,"rank":"Subgenus","valid_AphiaID":1504240,"valid_name":"Megalodon","valid_authority":"J.
+        De C. Sowerby, 1827","parentNameUsageID":1504240,"originalNameUsageID":1504240,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon (Megalodon) J. De C. Sowerby, 1827&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1640721
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1640721","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2025-10-21T08:01:32.627Z"},{"AphiaID":1604064,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604064","scientificname":"Megalodon
+        (Neomegalodon)","authority":"G\u00fcmbel, 1862","status":"superseded rank","unacceptreason":null,"taxonRankID":190,"rank":"Subgenus","valid_AphiaID":889803,"valid_name":"Neomegalodon","valid_authority":"G\u00fcmbel,
+        1862","parentNameUsageID":1504240,"originalNameUsageID":1604064,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon (Neomegalodon) G\u00fcmbel, 1862&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604064
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604064","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2025-10-21T08:01:32.627Z"},{"AphiaID":1604066,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604066","scientificname":"Megalodon
+        (Pachymegalodon)","authority":"G\u00fcmbel, 1862","status":"superseded rank","unacceptreason":null,"taxonRankID":190,"rank":"Subgenus","valid_AphiaID":873175,"valid_name":"Pachymegalodon","valid_authority":"G\u00fcmbel,
+        1862","parentNameUsageID":1504240,"originalNameUsageID":1604066,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon (Pachymegalodon) G\u00fcmbel, 1862&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604066
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604066","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2025-04-11T15:21:28.543Z"},{"AphiaID":1507407,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507407","scientificname":"Megalodon
+        angustus","authority":"G. Boehm, 1884","status":"unassessed","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":null,"valid_name":null,"valid_authority":null,"parentNameUsageID":1504240,"originalNameUsageID":1507407,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon angustus G. Boehm, 1884&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507407
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1507407","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2021-04-25T20:46:12.190Z"},{"AphiaID":1762401,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1762401","scientificname":"Megalodon
+        antiqua","authority":"(A. d''Orbigny, 1839)","status":"unassessed","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":null,"valid_name":null,"valid_authority":null,"parentNameUsageID":1504240,"originalNameUsageID":932531,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon antiqua (A. d''Orbigny, 1839)&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1762401
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1762401","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2024-07-26T11:45:40.040Z"},{"AphiaID":1797719,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1797719","scientificname":"Megalodon
+        bipartitus","authority":"F. A. Roemer, 1844","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1797718,"valid_name":"Goniophora
+        bipartita","valid_authority":"(F. A. Roemer, 1844)","parentNameUsageID":1504240,"originalNameUsageID":1797719,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon bipartitus F. A. Roemer, 1844&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1797719
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1797719","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2025-02-11T14:23:02.370Z"},{"AphiaID":1609055,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1609055","scientificname":"Megalodon
+        canadensis","authority":"Shimer, 1926","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1609054,"valid_name":"Triadomegalodon
+        canadensis","valid_authority":"(Shimer, 1926)","parentNameUsageID":1504240,"originalNameUsageID":1609055,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon canadensis Shimer, 1926&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1609055
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1609055","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-30T11:05:41.870Z"},{"AphiaID":1643707,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1643707","scientificname":"Megalodon
+        carinthiacum","authority":"(Bou\u00e9, 1835)","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1640411,"valid_name":"Physocardia
+        carinthiaca","valid_authority":"(Bou\u00e9, 1835)","parentNameUsageID":1504240,"originalNameUsageID":1640412,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon carinthiacum (Bou\u00e9, 1835)&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1643707
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1643707","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2023-02-23T11:59:30.580Z"},{"AphiaID":1604889,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604889","scientificname":"Megalodon
+        cassianus","authority":"R. Hoernes, 1876","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1346709,"valid_name":"Triadomegalodon
+        cassianus","valid_authority":"(R. Hoernes, 1876)","parentNameUsageID":1504240,"originalNameUsageID":1604889,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon cassianus R. Hoernes, 1876&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604889
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604889","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2023-07-20T13:54:12.890Z"},{"AphiaID":1504242,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1504242","scientificname":"Megalodon
+        cucullatus","authority":"J. De C. Sowerby, 1827","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1504242,"valid_name":"Megalodon
+        cucullatus","valid_authority":"J. De C. Sowerby, 1827","parentNameUsageID":1504240,"originalNameUsageID":1504242,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon cucullatus J. De C. Sowerby, 1827&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1504242
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1504242","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2021-04-09T19:00:50.673Z"},{"AphiaID":1507227,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507227","scientificname":"Megalodon
+        cultridens","authority":"Bittner, 1899","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1418332,"valid_name":"Rhaetomegalodon
+        cultridens","valid_authority":"(Bittner, 1899)","parentNameUsageID":1504240,"originalNameUsageID":1507227,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon cultridens Bittner, 1899&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507227
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1507227","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-06T07:49:34.407Z"},{"AphiaID":1892175,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1892175","scientificname":"Megalodon
+        cuneus","authority":"Tommasi, 1890","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1892172,"valid_name":"Neomegalodon
+        cuneus","valid_authority":"(Tommasi, 1890)","parentNameUsageID":1504240,"originalNameUsageID":1892175,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon cuneus Tommasi, 1890&nbsp;&#8224;. Accessed
+        through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1892175
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1892175","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2026-05-20T15:31:01.327Z"},{"AphiaID":1604882,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604882","scientificname":"Megalodon
+        damesi","authority":"R. Hoernes, 1876","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1346710,"valid_name":"Triadomegalodon
+        damesi","valid_authority":"(R. Hoernes, 1876)","parentNameUsageID":1504240,"originalNameUsageID":1604882,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon damesi R. Hoernes, 1876&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604882
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604882","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2023-07-20T13:54:12.890Z"},{"AphiaID":1895420,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1895420","scientificname":"Megalodon
+        elongatus","authority":"F. A. Roemer, 1843","status":"unassessed","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":null,"valid_name":null,"valid_authority":null,"parentNameUsageID":1504240,"originalNameUsageID":1895420,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon elongatus F. A. Roemer, 1843&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1895420
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1895420","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2026-06-05T14:32:03.390Z"},{"AphiaID":1552380,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1552380","scientificname":"Megalodon
+        globularis","authority":"Trechmann, 1918","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1550917,"valid_name":"Mysidioptera
+        globularis","valid_authority":"(Trechmann, 1918)","parentNameUsageID":1504240,"originalNameUsageID":1552380,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon globularis Trechmann, 1918&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1552380
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1552380","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2023-02-19T08:17:34.593Z"},{"AphiaID":1604535,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604535","scientificname":"Megalodon
+        gryphoides","authority":"G\u00fcmbel, 1861","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1604534,"valid_name":"Triadomegalodon
+        gryphoides","valid_authority":"(G\u00fcmbel, 1861)","parentNameUsageID":1504240,"originalNameUsageID":1604535,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon gryphoides G\u00fcmbel, 1861&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604535
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604535","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-10T07:24:59.733Z"},{"AphiaID":1640705,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1640705","scientificname":"Megalodon
+        hispanicus","authority":"Wurm, 1913","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1640703,"valid_name":"Neomegalodon
+        hispanicus","valid_authority":"(Wurm, 1913)","parentNameUsageID":1504240,"originalNameUsageID":1640705,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon hispanicus Wurm, 1913&nbsp;&#8224;. Accessed
+        through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1640705
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1640705","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2023-02-20T08:34:17.947Z"},{"AphiaID":1507225,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507225","scientificname":"Megalodon
+        klipsteinii","authority":"Bittner, 1895","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1481838,"valid_name":"Neomegalodon
+        klipsteinii","valid_authority":"(Bittner, 1895)","parentNameUsageID":1504240,"originalNameUsageID":1507225,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon klipsteinii Bittner, 1895&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507225
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1507225","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-06T07:49:34.407Z"},{"AphiaID":1507228,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507228","scientificname":"Megalodon
+        ladakhensis","authority":"Bittner, 1899","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1418253,"valid_name":"Triadomegalodon
+        ladakhensis","valid_authority":"(Bittner, 1899)","parentNameUsageID":1504240,"originalNameUsageID":1507228,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon ladakhensis Bittner, 1899&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507228
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1507228","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-06T07:49:34.407Z"},{"AphiaID":1640706,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1640706","scientificname":"Megalodon
+        malladae","authority":"Wurm, 1913","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1640704,"valid_name":"Neomegalodon
+        malladae","valid_authority":"(Wurm, 1913)","parentNameUsageID":1504240,"originalNameUsageID":1640706,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon malladae Wurm, 1913&nbsp;&#8224;. Accessed
+        through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1640706
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1640706","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2023-02-20T08:34:17.947Z"},{"AphiaID":1604884,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604884","scientificname":"Megalodon
+        mojsvari","authority":"R. Hoernes, 1876","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1346711,"valid_name":"Triadomegalodon
+        mojsvari","valid_authority":"(R. Hoernes, 1876)","parentNameUsageID":1504240,"originalNameUsageID":1604884,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon mojsvari R. Hoernes, 1876&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604884
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604884","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2023-07-20T13:54:12.890Z"},{"AphiaID":1899070,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1899070","scientificname":"Megalodon
+        obliquus","authority":"Whidborne, 1889","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1899069,"valid_name":"Goniophora
+        obliqua","valid_authority":"(Whidborne, 1889)","parentNameUsageID":1504240,"originalNameUsageID":1899070,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon obliquus Whidborne, 1889&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1899070
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1899070","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2026-07-02T13:46:56.680Z"},{"AphiaID":1507408,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507408","scientificname":"Megalodon
+        ovatus","authority":"G. Boehm, 1884","status":"unassessed","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":null,"valid_name":null,"valid_authority":null,"parentNameUsageID":1504240,"originalNameUsageID":1507408,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon ovatus G. Boehm, 1884&nbsp;&#8224;. Accessed
+        through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507408
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1507408","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2021-04-25T20:46:12.190Z"},{"AphiaID":1892174,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1892174","scientificname":"Megalodon
+        pinellii","authority":"Tommasi, 1890","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1892173,"valid_name":"Neomegalodon
+        pinellii","valid_authority":"(Tommasi, 1890)","parentNameUsageID":1504240,"originalNameUsageID":1892174,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon pinellii Tommasi, 1890&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1892174
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1892174","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2026-05-20T15:31:01.327Z"},{"AphiaID":1604517,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604517","scientificname":"Megalodon
+        poolei","authority":"J. B\u00f6hm, 1904","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1481841,"valid_name":"Neomegalodon
+        poolei","valid_authority":"(J. B\u00f6hm, 1904)","parentNameUsageID":1504240,"originalNameUsageID":1604517,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon poolei J. B\u00f6hm, 1904&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604517
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604517","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-10T07:24:59.733Z"},{"AphiaID":1507409,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507409","scientificname":"Megalodon
+        protractus","authority":"G. Boehm, 1884","status":"unassessed","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":null,"valid_name":null,"valid_authority":null,"parentNameUsageID":1504240,"originalNameUsageID":1507409,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon protractus G. Boehm, 1884&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507409
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1507409","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2021-04-25T20:46:12.190Z"},{"AphiaID":1604726,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604726","scientificname":"Megalodon
+        rostratiforme","authority":"Krumbeck, 1913","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1604727,"valid_name":"Neomegalodon
+        rostratiformis","valid_authority":"(Krumbeck, 1913)","parentNameUsageID":1504240,"originalNameUsageID":1604726,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon rostratiforme Krumbeck, 1913&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604726
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604726","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-11T07:29:14.130Z"},{"AphiaID":1604520,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604520","scientificname":"Megalodon
+        rotundatus","authority":"J. B\u00f6hm, 1904","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1481843,"valid_name":"Neomegalodon
+        rotundatus","valid_authority":"(J. B\u00f6hm, 1904)","parentNameUsageID":1504240,"originalNameUsageID":1604520,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon rotundatus J. B\u00f6hm, 1904&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604520
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604520","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-10T07:24:59.733Z"},{"AphiaID":1605145,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1605145","scientificname":"Megalodon
+        seccoi","authority":"Parona, 1888","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1481856,"valid_name":"Neomegalodon
+        seccoi","valid_authority":"(Parona, 1888)","parentNameUsageID":1504240,"originalNameUsageID":1605145,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon seccoi Parona, 1888&nbsp;&#8224;. Accessed
+        through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1605145
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1605145","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-12T19:35:32.220Z"},{"AphiaID":1604885,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604885","scientificname":"Megalodon
+        stoppani","authority":"R. Hoernes, 1876","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1481857,"valid_name":"Neomegalodon
+        stoppani","valid_authority":"(R. Hoernes, 1876)","parentNameUsageID":1504240,"originalNameUsageID":1604885,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon stoppani R. Hoernes, 1876&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604885
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604885","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2023-07-20T13:54:12.890Z"},{"AphiaID":1604683,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604683","scientificname":"Megalodon
+        subcolumbella","authority":"Koken, 1913","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1481849,"valid_name":"Neomegalodon
+        subcolumbellus","valid_authority":"(Koken, 1913)","parentNameUsageID":1504240,"originalNameUsageID":1604683,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon subcolumbella Koken, 1913&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604683
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604683","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-10T17:02:50.567Z"},{"AphiaID":1896099,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1896099","scientificname":"Megalodon
+        suboblongus","authority":"de Verneuil, 1845","status":"taxon inquirendum","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1896099,"valid_name":"Megalodon
+        suboblongus","valid_authority":"de Verneuil, 1845","parentNameUsageID":1504240,"originalNameUsageID":1896099,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon suboblongus de Verneuil, 1845&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1896099
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1896099","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2026-06-11T06:41:37.027Z"},{"AphiaID":1899111,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1899111","scientificname":"Megalodon
+        suborbicularis","authority":"F. A. Roemer, 1855","status":"unassessed","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":null,"valid_name":null,"valid_authority":null,"parentNameUsageID":1504240,"originalNameUsageID":1899111,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon suborbicularis F. A. Roemer, 1855&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1899111
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1899111","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2026-07-03T04:47:46.107Z"},{"AphiaID":1604420,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604420","scientificname":"Megalodon
+        subtriqueter","authority":"Fiedler, 1904","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1604419,"valid_name":"Neomegalodon
+        triqueter subtriqueter","valid_authority":"(Fiedler, 1904)","parentNameUsageID":1504240,"originalNameUsageID":1604420,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon subtriqueter Fiedler, 1904&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604420
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604420","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-10T07:24:59.733Z"},{"AphiaID":1892325,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1892325","scientificname":"Megalodon
+        thuringicus","authority":"Tegetmeyer, 1876","status":"unassessed","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":null,"valid_name":null,"valid_authority":null,"parentNameUsageID":1504240,"originalNameUsageID":1892325,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon thuringicus Tegetmeyer, 1876&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1892325
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1892325","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2026-05-21T10:49:25.117Z"},{"AphiaID":1604887,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604887","scientificname":"Megalodon
+        tofanae","authority":"R. Hoernes, 1876","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1346715,"valid_name":"Triadomegalodon
+        tofanae","valid_authority":"(R. Hoernes, 1876)","parentNameUsageID":1504240,"originalNameUsageID":1604887,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon tofanae R. Hoernes, 1876&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1604887
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1604887","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-10-11T19:50:39.517Z"},{"AphiaID":1616613,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1616613","scientificname":"Megalodon
+        tommasii","authority":"Repossi, 1904","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1616617,"valid_name":"Neomegalodon
+        tommasii","valid_authority":"(Repossi, 1904)","parentNameUsageID":1504240,"originalNameUsageID":1616613,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon tommasii Repossi, 1904&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1616613
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1616613","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2022-12-19T14:49:00.500Z"},{"AphiaID":1554977,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1554977","scientificname":"Megalodon
+        tongrenensis","authority":"Chen & Z.-M. Zhang, 1979","status":"unassessed","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":null,"valid_name":null,"valid_authority":null,"parentNameUsageID":1504240,"originalNameUsageID":1554977,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon tongrenensis Chen & Z.-M. Zhang, 1979&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1554977
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1554977","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2021-12-29T10:51:35.627Z"},{"AphiaID":1507404,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507404","scientificname":"Megalodon
+        triqueter","authority":"(Wulfen, 1793)","status":"superseded combination","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1507403,"valid_name":"Neomegalodon
+        triqueter","valid_authority":"(Wulfen, 1793)","parentNameUsageID":1504240,"originalNameUsageID":1507402,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon triqueter (Wulfen, 1793)&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1507404
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1507404","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2023-02-19T08:17:34.593Z"},{"AphiaID":1713369,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1713369","scientificname":"Megalodon
+        yanceyi","authority":"Nakazawa, 2002","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":1713369,"valid_name":"Megalodon
+        yanceyi","valid_authority":"Nakazawa, 2002","parentNameUsageID":1504240,"originalNameUsageID":1892323,"kingdom":"Animalia","phylum":"Mollusca","class":"Bivalvia","order":"Megalodontida","family":"Megalodontidae","genus":"Megalodon","citation":"MolluscaBase
+        eds. (2026). MolluscaBase. Megalodon yanceyi Nakazawa, 2002&nbsp;&#8224;.
+        Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1713369
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:1713369","isMarine":1,"isBrackish":0,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2026-05-21T10:49:25.117Z"}]'
+  recorded_at: 2026-12-26 16:34:13
+recorded_with: VCR-vcr/2.1.0

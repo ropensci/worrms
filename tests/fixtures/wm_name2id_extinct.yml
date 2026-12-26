@@ -1,0 +1,102 @@
+http_interactions:
+- request:
+    method: GET
+    uri: https://www.marinespecies.org/rest/AphiaIDByName/Acropora%20alvarezi?marine_only=false&extant_only=false
+  response:
+    status: 200
+    headers:
+      status: 'HTTP/2 200 '
+      date: Sat, 26 Dec 2026 16:17:42 GMT
+      server: Apache/2.4.72 (Win64) mod_log_rotate/1.02
+      content-security-policy: upgrade-insecure-requests; script-src * 'unsafe-inline'
+        'unsafe-eval' blob:; object-src *; frame-ancestors 'self' www.vliz.be vliz.be
+        form.vliz.be www.omes-monitoring.be omes-monitoring.be;
+      cross-origin-opener-policy: same-origin
+      strict-transport-security: max-age=31536000
+      x-content-type-options: nosniff
+      referrer-policy: no-referrer-when-downgrade
+      access-control-allow-origin: '*'
+      access-control-allow-headers: X-Requested-With, Content-Type, Accept, Origin,
+        Authorization
+      access-control-allow-methods: GET, POST, OPTIONS
+      content-length: '6'
+      content-type: application/json
+      set-cookie: vliz_webc=vliz_webc2; path=/
+    body:
+      string: '863506'
+  recorded_at: 2026-12-26 16:17:44
+- request:
+    method: GET
+    uri: https://www.marinespecies.org/rest/AphiaIDByName/Acropora%20alvarezi?marine_only=false&extant_only=false
+  response:
+    status: 200
+    headers:
+      status: 'HTTP/2 200 '
+      date: Sat, 26 Dec 2026 16:17:44 GMT
+      server: Apache/2.4.72 (Win64) mod_log_rotate/1.02
+      content-security-policy: upgrade-insecure-requests; script-src * 'unsafe-inline'
+        'unsafe-eval' blob:; object-src *; frame-ancestors 'self' www.vliz.be vliz.be
+        form.vliz.be www.omes-monitoring.be omes-monitoring.be;
+      cross-origin-opener-policy: same-origin
+      strict-transport-security: max-age=31536000
+      x-content-type-options: nosniff
+      referrer-policy: no-referrer-when-downgrade
+      access-control-allow-origin: '*'
+      access-control-allow-headers: X-Requested-With, Content-Type, Accept, Origin,
+        Authorization
+      access-control-allow-methods: GET, POST, OPTIONS
+      content-length: '6'
+      content-type: application/json
+      set-cookie: vliz_webc=vliz_webc1; path=/
+    body:
+      string: '863506'
+  recorded_at: 2026-12-26 16:17:44
+- request:
+    method: GET
+    uri: https://www.marinespecies.org/rest/AphiaIDByName/Acropora%20alvarezi?marine_only=false&extant_only=true
+  response:
+    status: 204
+    headers:
+      status: 'HTTP/2 204 '
+      date: Sat, 26 Dec 2026 16:17:44 GMT
+      server: Apache/2.4.72 (Win64) mod_log_rotate/1.02
+      content-security-policy: upgrade-insecure-requests; script-src * 'unsafe-inline'
+        'unsafe-eval' blob:; object-src *; frame-ancestors 'self' www.vliz.be vliz.be
+        form.vliz.be www.omes-monitoring.be omes-monitoring.be;
+      cross-origin-opener-policy: same-origin
+      strict-transport-security: max-age=31536000
+      x-content-type-options: nosniff
+      referrer-policy: no-referrer-when-downgrade
+      access-control-allow-origin: '*'
+      access-control-allow-headers: X-Requested-With, Content-Type, Accept, Origin,
+        Authorization
+      access-control-allow-methods: GET, POST, OPTIONS
+      set-cookie: vliz_webc=vliz_webc1; path=/
+    body:
+      raw_gzip: eJwBAAD//wAAAAE=
+  recorded_at: 2026-12-26 16:17:44
+- request:
+    method: GET
+    uri: https://www.marinespecies.org/rest/AphiaIDByName/Acropora%20alvarezi?marine_only=false&extant_only=true
+  response:
+    status: 204
+    headers:
+      status: 'HTTP/2 204 '
+      date: Sat, 26 Dec 2026 16:17:44 GMT
+      server: Apache/2.4.72 (Win64) mod_log_rotate/1.02
+      content-security-policy: upgrade-insecure-requests; script-src * 'unsafe-inline'
+        'unsafe-eval' blob:; object-src *; frame-ancestors 'self' www.vliz.be vliz.be
+        form.vliz.be www.omes-monitoring.be omes-monitoring.be;
+      cross-origin-opener-policy: same-origin
+      strict-transport-security: max-age=31536000
+      x-content-type-options: nosniff
+      referrer-policy: no-referrer-when-downgrade
+      access-control-allow-origin: '*'
+      access-control-allow-headers: X-Requested-With, Content-Type, Accept, Origin,
+        Authorization
+      access-control-allow-methods: GET, POST, OPTIONS
+      set-cookie: vliz_webc=vliz_webc1; path=/
+    body:
+      raw_gzip: eJwBAAD//wAAAAE=
+  recorded_at: 2026-12-26 16:17:44
+recorded_with: VCR-vcr/2.1.0

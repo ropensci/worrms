@@ -1,7 +1,7 @@
 http_interactions:
 - request:
     method: get
-    uri: https://www.marinespecies.org/rest/AphiaIDByName/Rhincodon?marine_only=false
+    uri: https://www.marinespecies.org/rest/AphiaIDByName/Rhincodon?marine_only=false&extant_only=true
     body:
       encoding: ''
       string: ''
@@ -33,7 +33,7 @@ http_interactions:
   recorded_with: vcr/0.5.4, webmockr/0.6.2
 - request:
     method: get
-    uri: https://www.marinespecies.org/rest/AphiaIDByName/Gadus%20morhua?marine_only=false
+    uri: https://www.marinespecies.org/rest/AphiaIDByName/Gadus%20morhua?marine_only=false&extant_only=true
     body:
       encoding: ''
       string: ''

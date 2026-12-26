@@ -1,0 +1,189 @@
+http_interactions:
+- request:
+    method: GET
+    uri: https://www.marinespecies.org/rest/AphiaRecordsByDate?startdate=2015-11-22T17%3A30%3A26Z&enddate=2015-11-22T17%3A30%3A28Z&marine_only=true&offset=1&extant_only=true
+  response:
+    status: 200
+    headers:
+      status: 'HTTP/2 200 '
+      date: Sat, 26 Dec 2026 16:17:53 GMT
+      server: Apache/2.4.72 (Win64) mod_log_rotate/1.02
+      content-security-policy: upgrade-insecure-requests; script-src * 'unsafe-inline'
+        'unsafe-eval' blob:; object-src *; frame-ancestors 'self' www.vliz.be vliz.be
+        form.vliz.be www.omes-monitoring.be omes-monitoring.be;
+      cross-origin-opener-policy: same-origin
+      strict-transport-security: max-age=31536000
+      x-content-type-options: nosniff
+      referrer-policy: no-referrer-when-downgrade
+      access-control-allow-origin: '*'
+      access-control-allow-headers: X-Requested-With, Content-Type, Accept, Origin,
+        Authorization
+      access-control-allow-methods: GET, POST, OPTIONS
+      content-length: '967'
+      content-type: application/json
+      set-cookie: vliz_webc=vliz_webc2; path=/
+    body:
+      string: '[{"AphiaID":430650,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=430650","scientificname":"Acropora
+        papillare","authority":"Latypov, 1992","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":430650,"valid_name":"Acropora
+        papillare","valid_authority":"Latypov, 1992","parentNameUsageID":205469,"originalNameUsageID":430650,"kingdom":"Animalia","phylum":"Cnidaria","class":"Hexacorallia","order":"Scleractinia","family":"Acroporidae","genus":"Acropora","citation":"Hoeksema,
+        B. W.; Cairns, S.; Samimi-Namin, K. (2026). World List of Scleractinia. Acropora
+        papillare Latypov, 1992. Accessed through: World Register of Marine Species
+        at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=430650 on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:430650","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":0,"match_type":"exact","modified":"2015-11-22T17:30:27.120Z"}]'
+  recorded_at: 2026-12-26 16:17:58
+- request:
+    method: GET
+    uri: https://www.marinespecies.org/rest/AphiaRecordsByDate?startdate=2015-11-22T17%3A30%3A26Z&enddate=2015-11-22T17%3A30%3A28Z&marine_only=true&offset=1&extant_only=false
+  response:
+    status: 200
+    headers:
+      status: 'HTTP/2 200 '
+      date: Sat, 26 Dec 2026 16:17:58 GMT
+      server: Apache/2.4.72 (Win64) mod_log_rotate/1.02
+      content-security-policy: upgrade-insecure-requests; script-src * 'unsafe-inline'
+        'unsafe-eval' blob:; object-src *; frame-ancestors 'self' www.vliz.be vliz.be
+        form.vliz.be www.omes-monitoring.be omes-monitoring.be;
+      cross-origin-opener-policy: same-origin
+      strict-transport-security: max-age=31536000
+      x-content-type-options: nosniff
+      referrer-policy: no-referrer-when-downgrade
+      access-control-allow-origin: '*'
+      access-control-allow-headers: X-Requested-With, Content-Type, Accept, Origin,
+        Authorization
+      access-control-allow-methods: GET, POST, OPTIONS
+      content-type: application/json
+      set-cookie: vliz_webc=vliz_webc1; path=/
+    body:
+      string: '[{"AphiaID":430650,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=430650","scientificname":"Acropora
+        papillare","authority":"Latypov, 1992","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":430650,"valid_name":"Acropora
+        papillare","valid_authority":"Latypov, 1992","parentNameUsageID":205469,"originalNameUsageID":430650,"kingdom":"Animalia","phylum":"Cnidaria","class":"Hexacorallia","order":"Scleractinia","family":"Acroporidae","genus":"Acropora","citation":"Hoeksema,
+        B. W.; Cairns, S.; Samimi-Namin, K. (2026). World List of Scleractinia. Acropora
+        papillare Latypov, 1992. Accessed through: World Register of Marine Species
+        at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=430650 on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:430650","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":0,"match_type":"exact","modified":"2015-11-22T17:30:27.120Z"},{"AphiaID":863478,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863478","scientificname":"Acropora
+        duncani","authority":"(Reuss, 1866)","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":863478,"valid_name":"Acropora
+        duncani","valid_authority":"(Reuss, 1866)","parentNameUsageID":205469,"originalNameUsageID":863479,"kingdom":"Animalia","phylum":"Cnidaria","class":"Hexacorallia","order":"Scleractinia","family":"Acroporidae","genus":"Acropora","citation":"Hoeksema,
+        B. W.; Cairns, S.; Samimi-Namin, K. (2026). World List of Scleractinia. Acropora
+        duncani (Reuss, 1866)&nbsp;&#8224;. Accessed through: World Register of Marine
+        Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863478
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:863478","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2015-11-22T17:30:27.120Z"},{"AphiaID":863480,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863480","scientificname":"Acropora
+        borneoensis","authority":"(Felix, 1921)","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":863480,"valid_name":"Acropora
+        borneoensis","valid_authority":"(Felix, 1921)","parentNameUsageID":205469,"originalNameUsageID":863481,"kingdom":"Animalia","phylum":"Cnidaria","class":"Hexacorallia","order":"Scleractinia","family":"Acroporidae","genus":"Acropora","citation":"Hoeksema,
+        B. W.; Cairns, S.; Samimi-Namin, K. (2026). World List of Scleractinia. Acropora
+        borneoensis (Felix, 1921)&nbsp;&#8224;. Accessed through: World Register of
+        Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863480
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:863480","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2015-11-22T17:30:27.120Z"},{"AphiaID":863485,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863485","scientificname":"Acropora
+        bartonensis","authority":"Wallace, 2008","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":863485,"valid_name":"Acropora
+        bartonensis","valid_authority":"Wallace, 2008","parentNameUsageID":205469,"originalNameUsageID":863485,"kingdom":"Animalia","phylum":"Cnidaria","class":"Hexacorallia","order":"Scleractinia","family":"Acroporidae","genus":"Acropora","citation":"Hoeksema,
+        B. W.; Cairns, S.; Samimi-Namin, K. (2026). World List of Scleractinia. Acropora
+        bartonensis Wallace, 2008&nbsp;&#8224;. Accessed through: World Register of
+        Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863485
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:863485","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2015-11-22T17:30:27.120Z"},{"AphiaID":863486,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863486","scientificname":"Acropora
+        elenae","authority":"Santodomingo, Wallace & Johnson, 2015","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":863486,"valid_name":"Acropora
+        elenae","valid_authority":"Santodomingo, Wallace & Johnson, 2015","parentNameUsageID":205469,"originalNameUsageID":863486,"kingdom":"Animalia","phylum":"Cnidaria","class":"Hexacorallia","order":"Scleractinia","family":"Acroporidae","genus":"Acropora","citation":"Hoeksema,
+        B. W.; Cairns, S.; Samimi-Namin, K. (2026). World List of Scleractinia. Acropora
+        elenae Santodomingo, Wallace & Johnson, 2015&nbsp;&#8224;. Accessed through:
+        World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863486
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:863486","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2015-11-22T17:30:27.120Z"},{"AphiaID":863490,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863490","scientificname":"Acropora
+        emanuelae","authority":"Santodomingo, Wallace & Johnson, 2015","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":863490,"valid_name":"Acropora
+        emanuelae","valid_authority":"Santodomingo, Wallace & Johnson, 2015","parentNameUsageID":205469,"originalNameUsageID":863490,"kingdom":"Animalia","phylum":"Cnidaria","class":"Hexacorallia","order":"Scleractinia","family":"Acroporidae","genus":"Acropora","citation":"Hoeksema,
+        B. W.; Cairns, S.; Samimi-Namin, K. (2026). World List of Scleractinia. Acropora
+        emanuelae Santodomingo, Wallace & Johnson, 2015&nbsp;&#8224;. Accessed through:
+        World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863490
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:863490","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2015-11-22T17:30:27.120Z"},{"AphiaID":863491,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863491","scientificname":"Acropora
+        darrellae","authority":"Santodomingo, Wallace & Johnson, 2015","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":863491,"valid_name":"Acropora
+        darrellae","valid_authority":"Santodomingo, Wallace & Johnson, 2015","parentNameUsageID":205469,"originalNameUsageID":863491,"kingdom":"Animalia","phylum":"Cnidaria","class":"Hexacorallia","order":"Scleractinia","family":"Acroporidae","genus":"Acropora","citation":"Hoeksema,
+        B. W.; Cairns, S.; Samimi-Namin, K. (2026). World List of Scleractinia. Acropora
+        darrellae Santodomingo, Wallace & Johnson, 2015&nbsp;&#8224;. Accessed through:
+        World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863491
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:863491","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2015-11-22T17:30:27.120Z"},{"AphiaID":863492,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863492","scientificname":"Acropora
+        hasibuani","authority":"Santodomingo, Wallace & Johnson, 2015","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":863492,"valid_name":"Acropora
+        hasibuani","valid_authority":"Santodomingo, Wallace & Johnson, 2015","parentNameUsageID":205469,"originalNameUsageID":863492,"kingdom":"Animalia","phylum":"Cnidaria","class":"Hexacorallia","order":"Scleractinia","family":"Acroporidae","genus":"Acropora","citation":"Hoeksema,
+        B. W.; Cairns, S.; Samimi-Namin, K. (2026). World List of Scleractinia. Acropora
+        hasibuani Santodomingo, Wallace & Johnson, 2015&nbsp;&#8224;. Accessed through:
+        World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863492
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:863492","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2015-11-22T17:30:27.120Z"},{"AphiaID":863493,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863493","scientificname":"Acropora
+        renemai","authority":"Santodomingo, Wallace & Johnson, 2015","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":863493,"valid_name":"Acropora
+        renemai","valid_authority":"Santodomingo, Wallace & Johnson, 2015","parentNameUsageID":205469,"originalNameUsageID":863493,"kingdom":"Animalia","phylum":"Cnidaria","class":"Hexacorallia","order":"Scleractinia","family":"Acroporidae","genus":"Acropora","citation":"Hoeksema,
+        B. W.; Cairns, S.; Samimi-Namin, K. (2026). World List of Scleractinia. Acropora
+        renemai Santodomingo, Wallace & Johnson, 2015&nbsp;&#8224;. Accessed through:
+        World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863493
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:863493","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2015-11-22T17:30:27.120Z"},{"AphiaID":863494,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863494","scientificname":"Isopora
+        matahari","authority":"Santodomingo, Wallace & Johnson, 2015","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":863494,"valid_name":"Isopora
+        matahari","valid_authority":"Santodomingo, Wallace & Johnson, 2015","parentNameUsageID":730685,"originalNameUsageID":863494,"kingdom":"Animalia","phylum":"Cnidaria","class":"Hexacorallia","order":"Scleractinia","family":"Acroporidae","genus":"Isopora","citation":"Hoeksema,
+        B. W.; Cairns, S.; Samimi-Namin, K. (2026). World List of Scleractinia. Isopora
+        matahari Santodomingo, Wallace & Johnson, 2015&nbsp;&#8224;. Accessed through:
+        World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863494
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:863494","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2015-11-22T17:30:27.120Z"},{"AphiaID":863495,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863495","scientificname":"Acropora
+        salentina","authority":"Wallace & Bosselini, 2015","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":863495,"valid_name":"Acropora
+        salentina","valid_authority":"Wallace & Bosselini, 2015","parentNameUsageID":205469,"originalNameUsageID":863495,"kingdom":"Animalia","phylum":"Cnidaria","class":"Hexacorallia","order":"Scleractinia","family":"Acroporidae","genus":"Acropora","citation":"Hoeksema,
+        B. W.; Cairns, S.; Samimi-Namin, K. (2026). World List of Scleractinia. Acropora
+        salentina Wallace & Bosselini, 2015&nbsp;&#8224;. Accessed through: World
+        Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863495
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:863495","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2015-11-22T17:30:27.120Z"},{"AphiaID":863496,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863496","scientificname":"Acropora
+        slovenica","authority":"Wallace & Bosselini, 2015","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":863496,"valid_name":"Acropora
+        slovenica","valid_authority":"Wallace & Bosselini, 2015","parentNameUsageID":205469,"originalNameUsageID":863496,"kingdom":"Animalia","phylum":"Cnidaria","class":"Hexacorallia","order":"Scleractinia","family":"Acroporidae","genus":"Acropora","citation":"Hoeksema,
+        B. W.; Cairns, S.; Samimi-Namin, K. (2026). World List of Scleractinia. Acropora
+        slovenica Wallace & Bosselini, 2015&nbsp;&#8224;. Accessed through: World
+        Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863496
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:863496","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2015-11-22T17:30:27.120Z"},{"AphiaID":863497,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863497","scientificname":"Acropora
+        haidingeri","authority":"(Reuss, 1864)","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":863497,"valid_name":"Acropora
+        haidingeri","valid_authority":"(Reuss, 1864)","parentNameUsageID":205469,"originalNameUsageID":863606,"kingdom":"Animalia","phylum":"Cnidaria","class":"Hexacorallia","order":"Scleractinia","family":"Acroporidae","genus":"Acropora","citation":"Hoeksema,
+        B. W.; Cairns, S.; Samimi-Namin, K. (2026). World List of Scleractinia. Acropora
+        haidingeri (Reuss, 1864)&nbsp;&#8224;. Accessed through: World Register of
+        Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863497
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:863497","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2015-11-22T17:30:27.120Z"},{"AphiaID":863499,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863499","scientificname":"Acropora
+        wilsonae","authority":"Wallace, 2008","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":863499,"valid_name":"Acropora
+        wilsonae","valid_authority":"Wallace, 2008","parentNameUsageID":205469,"originalNameUsageID":863499,"kingdom":"Animalia","phylum":"Cnidaria","class":"Hexacorallia","order":"Scleractinia","family":"Acroporidae","genus":"Acropora","citation":"Hoeksema,
+        B. W.; Cairns, S.; Samimi-Namin, K. (2026). World List of Scleractinia. Acropora
+        wilsonae Wallace, 2008&nbsp;&#8224;. Accessed through: World Register of Marine
+        Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863499
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:863499","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2015-11-22T17:30:27.120Z"},{"AphiaID":863500,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863500","scientificname":"Acropora
+        piedmontensis","authority":"Wallace & Bosselini, 2015","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":863500,"valid_name":"Acropora
+        piedmontensis","valid_authority":"Wallace & Bosselini, 2015","parentNameUsageID":205469,"originalNameUsageID":863500,"kingdom":"Animalia","phylum":"Cnidaria","class":"Hexacorallia","order":"Scleractinia","family":"Acroporidae","genus":"Acropora","citation":"Hoeksema,
+        B. W.; Cairns, S.; Samimi-Namin, K. (2026). World List of Scleractinia. Acropora
+        piedmontensis Wallace & Bosselini, 2015&nbsp;&#8224;. Accessed through: World
+        Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863500
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:863500","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2015-11-22T17:30:27.120Z"},{"AphiaID":863501,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863501","scientificname":"Acropora
+        proteacea","authority":"Wallace, 2008","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":863501,"valid_name":"Acropora
+        proteacea","valid_authority":"Wallace, 2008","parentNameUsageID":205469,"originalNameUsageID":863501,"kingdom":"Animalia","phylum":"Cnidaria","class":"Hexacorallia","order":"Scleractinia","family":"Acroporidae","genus":"Acropora","citation":"Hoeksema,
+        B. W.; Cairns, S.; Samimi-Namin, K. (2026). World List of Scleractinia. Acropora
+        proteacea Wallace, 2008&nbsp;&#8224;. Accessed through: World Register of
+        Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863501
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:863501","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2015-11-22T17:30:27.120Z"},{"AphiaID":863502,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863502","scientificname":"Acropora
+        macrocalyx","authority":"Wallace & Bosselini, 2015","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":863502,"valid_name":"Acropora
+        macrocalyx","valid_authority":"Wallace & Bosselini, 2015","parentNameUsageID":205469,"originalNameUsageID":863502,"kingdom":"Animalia","phylum":"Cnidaria","class":"Hexacorallia","order":"Scleractinia","family":"Acroporidae","genus":"Acropora","citation":"Hoeksema,
+        B. W.; Cairns, S.; Samimi-Namin, K. (2026). World List of Scleractinia. Acropora
+        macrocalyx Wallace & Bosselini, 2015&nbsp;&#8224;. Accessed through: World
+        Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863502
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:863502","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2015-11-22T17:30:27.120Z"},{"AphiaID":863503,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863503","scientificname":"Acropora
+        britannica","authority":"Wallace, 2008","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":863503,"valid_name":"Acropora
+        britannica","valid_authority":"Wallace, 2008","parentNameUsageID":205469,"originalNameUsageID":863503,"kingdom":"Animalia","phylum":"Cnidaria","class":"Hexacorallia","order":"Scleractinia","family":"Acroporidae","genus":"Acropora","citation":"Hoeksema,
+        B. W.; Cairns, S.; Samimi-Namin, K. (2026). World List of Scleractinia. Acropora
+        britannica Wallace, 2008&nbsp;&#8224;. Accessed through: World Register of
+        Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863503
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:863503","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2015-11-22T17:30:27.120Z"},{"AphiaID":863504,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863504","scientificname":"Acropora
+        deformis","authority":"(Michelin, 1840)","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":863504,"valid_name":"Acropora
+        deformis","valid_authority":"(Michelin, 1840)","parentNameUsageID":205469,"originalNameUsageID":863505,"kingdom":"Animalia","phylum":"Cnidaria","class":"Hexacorallia","order":"Scleractinia","family":"Acroporidae","genus":"Acropora","citation":"Hoeksema,
+        B. W.; Cairns, S.; Samimi-Namin, K. (2026). World List of Scleractinia. Acropora
+        deformis (Michelin, 1840)&nbsp;&#8224;. Accessed through: World Register of
+        Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863504
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:863504","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2015-11-22T17:30:27.120Z"},{"AphiaID":863506,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863506","scientificname":"Acropora
+        alvarezi","authority":"Wallace, 2008","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":863506,"valid_name":"Acropora
+        alvarezi","valid_authority":"Wallace, 2008","parentNameUsageID":205469,"originalNameUsageID":863506,"kingdom":"Animalia","phylum":"Cnidaria","class":"Hexacorallia","order":"Scleractinia","family":"Acroporidae","genus":"Acropora","citation":"Hoeksema,
+        B. W.; Cairns, S.; Samimi-Namin, K. (2026). World List of Scleractinia. Acropora
+        alvarezi Wallace, 2008&nbsp;&#8224;. Accessed through: World Register of Marine
+        Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863506
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:863506","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2015-11-22T17:30:27.120Z"},{"AphiaID":863507,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863507","scientificname":"Acropora
+        solanderi","authority":"(Defrance, 1828)","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":863507,"valid_name":"Acropora
+        solanderi","valid_authority":"(Defrance, 1828)","parentNameUsageID":205469,"originalNameUsageID":863511,"kingdom":"Animalia","phylum":"Cnidaria","class":"Hexacorallia","order":"Scleractinia","family":"Acroporidae","genus":"Acropora","citation":"Hoeksema,
+        B. W.; Cairns, S.; Samimi-Namin, K. (2026). World List of Scleractinia. Acropora
+        solanderi (Defrance, 1828)&nbsp;&#8224;. Accessed through: World Register
+        of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863507
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:863507","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2015-11-22T17:30:27.120Z"},{"AphiaID":863508,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863508","scientificname":"Acropora
+        roemeri","authority":"(Duncan, 1866)","status":"accepted","unacceptreason":null,"taxonRankID":220,"rank":"Species","valid_AphiaID":863508,"valid_name":"Acropora
+        roemeri","valid_authority":"(Duncan, 1866)","parentNameUsageID":205469,"originalNameUsageID":863509,"kingdom":"Animalia","phylum":"Cnidaria","class":"Hexacorallia","order":"Scleractinia","family":"Acroporidae","genus":"Acropora","citation":"Hoeksema,
+        B. W.; Cairns, S.; Samimi-Namin, K. (2026). World List of Scleractinia. Acropora
+        roemeri (Duncan, 1866)&nbsp;&#8224;. Accessed through: World Register of Marine
+        Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=863508
+        on 2026-12-26","lsid":"urn:lsid:marinespecies.org:taxname:863508","isMarine":1,"isBrackish":null,"isFreshwater":0,"isTerrestrial":0,"isExtinct":1,"match_type":"exact","modified":"2015-11-22T17:30:27.120Z"}]'
+  recorded_at: 2026-12-26 16:18:00
+recorded_with: VCR-vcr/2.1.0

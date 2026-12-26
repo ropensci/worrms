@@ -4,12 +4,14 @@
 \alias{wm_records_names}
 \title{Get records for one or more taxonomic names}
 \usage{
-wm_records_names(name, marine_only = TRUE, ...)
+wm_records_names(name, marine_only = TRUE, extant_only = TRUE, ...)
 }
 \arguments{
 \item{name}{(character) one or more taxonomic names.}
 
 \item{marine_only}{(logical) marine only or not. default: \code{TRUE}}
+
+\item{extant_only}{(logical) extant only or not. default: \code{TRUE}}
 
 \item{...}{named curl options. see \code{curl::curl_options}}
 }
@@ -36,6 +38,7 @@ as this is the plural version for \code{\link[=wm_records_name]{wm_records_name(
 \dontrun{
 wm_records_names(name = 'Leucophaeus scoresbii')
 wm_records_names(name = c('Leucophaeus scoresbii', 'Coryphaena'))
+wm_records_names(name = 'Acropora alvarezi', extant_only = FALSE)
 
 # Compare the genus recorded for a synonym with its accepted genus.
 synonym <- wm_records_names("Gadus aeglefinus")[[1]]

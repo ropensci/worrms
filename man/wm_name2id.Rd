@@ -5,9 +5,9 @@
 \alias{wm_name2id_}
 \title{Get AphiaID from a taxonomic name}
 \usage{
-wm_name2id(name, marine_only = FALSE, ...)
+wm_name2id(name, marine_only = FALSE, extant_only = TRUE, ...)
 
-wm_name2id_(name, marine_only = FALSE, ...)
+wm_name2id_(name, marine_only = FALSE, extant_only = TRUE, ...)
 }
 \arguments{
 \item{name}{(character) a taxonomic name, required. For
@@ -16,6 +16,9 @@ can be \code{length(name) >= 1}}
 
 \item{marine_only}{(logical) restrict results to marine taxa. The default
 \code{FALSE} includes non-marine taxa registered in WoRMS.}
+
+\item{extant_only}{(logical) restrict results to extant taxa. The default
+\code{TRUE} excludes extinct taxa; set to \code{FALSE} to include extinct taxa.}
 
 \item{...}{named curl options. see \code{curl::curl_options}}
 }
@@ -48,6 +51,7 @@ parse output by your inputs.
 \dontrun{
 wm_name2id(name = "Rhincodon", marine_only = TRUE)
 wm_name2id(name = "Crex crex")
+wm_name2id(name = "Acropora alvarezi", extant_only = FALSE)
 wm_name2id_(name = c("Rhincodon", "Gadus morhua"))
 }
 }
