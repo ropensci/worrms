@@ -1,7 +1,15 @@
+worrms 0.4.4
+============
+
+### MINOR IMPROVEMENTS
+
+* function `wm_name2id()` now accepts an optional parameter `marine_only` (default: FALSE) (#52)
+* explain that the returned classification fields for a synonym are those of that synonym (not of the accepted name) (#53)
+
 worrms 0.4.3
 ============
 
-New maintainer: Bart Vanhoorne <bartv@vliz.be>
+New maintainer: [@bart-v](https://github.com/bart-v)
 
 ### MINOR IMPROVEMENTS
 
@@ -18,7 +26,6 @@ worrms 0.4.2
 ### MINOR IMPROVEMENTS
 
 * fix a few failing tests on cran (#22)
-
 
 worrms 0.4.0
 ============
@@ -40,7 +47,6 @@ worrms 0.4.0
 ### BUG FIXES
 
 * fix `wm_children` test that was failing on cran checks (#21)
-
 
 worrms 0.3.2
 ============
@@ -64,7 +70,6 @@ worrms 0.3.0
 
 * make sure that functions that accept only 1 input for the first parameter error well with an informative message (#15)
 
-
 worrms 0.2.8
 ============
 
@@ -72,7 +77,6 @@ worrms 0.2.8
 
 * Integration with `vcr` and `webmockr` packages for unit test stubbing
 * gains new functions for getting WORMS traits data (they call them "attributes"): `wm_attr_aphia`, `wm_attr_aphia_`, `wm_attr_category`, `wm_attr_category_`, `wm_attr_data`, `wm_attr_data_`, `wm_attr_def`, `wm_attr_def_`  (#3)
-
 
 worrms 0.2.0
 ============
@@ -90,7 +94,6 @@ package API. (#4) (#6)
 
 * Moved to using markdown docs (#5)
 * All functions now state what they return (#9)
-
 
 worrms 0.1.0
 ============
