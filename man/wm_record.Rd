@@ -10,7 +10,7 @@ wm_record(id, ...)
 wm_record_(id = NULL, name = NULL, ...)
 }
 \arguments{
-\item{id}{(numeric/integer) one or more AphiaIDs.}
+\item{id}{(numeric/integer) 1 to 50 AphiaIDs per request.}
 
 \item{...}{named curl options. see \code{curl::curl_options}}
 
@@ -32,12 +32,14 @@ For a synonym, \code{valid_AphiaID}, \code{valid_name} and \code{valid_authority
 the accepted name. Its classification can differ. To look up the accepted
 classification, pass \code{valid_AphiaID} to \code{\link[=wm_record]{wm_record()}}.
 }
-\note{
-\code{wm_record()} accepts multiple IDs directly.
-}
 \examples{
 \dontrun{
 wm_record(id = 105706)
-wm_record(id = c(105706, 126436))
+ids <- c(105706, 126436)
+wm_record(id = ids)
+
+# For longer vectors, split the IDs into batches of up to 50.
+batches <- split(ids, ceiling(seq_along(ids) / 50))
+records <- do.call(rbind, lapply(batches, wm_record))
 }
 }
