@@ -9,35 +9,32 @@ wm_records_rank(rank_id, id = NULL, offset = 1, ...)
 \arguments{
 \item{rank_id}{(numeric/integer) a rank id}
 
-\item{id}{(character) a single AphiaID}
+\item{id}{(numeric/integer) an optional AphiaID to restrict the results
+to a parent taxon.}
 
-\item{offset}{(integer) record to start at. default: 1}
+\item{offset}{(integer) one-based position of the first record to return.
+After a full page of 50 records, use \code{offset = 51} to start the next page.}
 
 \item{...}{named curl options. see \code{curl::curl_options}}
 }
 \value{
-A tibble/data.frame. when using underscore method, outputs from
-each input are binded together, but can be split by \code{id} column
+A tibble of WoRMS records.
 }
 \description{
 Get AphiaRecords for a given taxonRankID
 }
-\section{Singular vs. plural}{
+\details{
+Each row describes the WoRMS record identified by \code{AphiaID}. The
+\code{scientificname}, \code{authority}, \code{status} and classification columns
+(\code{kingdom} through \code{genus}) describe that record.
 
-Of the two sister functions, the one without the underscore is the original
-function that wraps the relavant WoRMS API method - and only accepts
-one thing (i.e., name or AphiaID) per request.
-
-The sister function with the underscore at the end is the plural version,
-accepting more than one input. Internally this function loops over
-the non-underscore method, and labels output (whether it's a list or
-data.frame rows) with the input names or IDs so that you can easily
-parse output by your inputs.
+For a synonym, \code{valid_AphiaID}, \code{valid_name} and \code{valid_authority} identify
+the accepted name. Its classification can differ. To look up the accepted
+classification, pass \code{valid_AphiaID} to \code{\link[=wm_record]{wm_record()}}.
 }
-
 \examples{
 \dontrun{
-wm_records_rank(rank_id = 180, id = 106776)
-wm_records_rank(rank_id = 180, id = 106776, offset = 50)
+wm_records_rank(rank_id = 220, id = 14260)
+wm_records_rank(rank_id = 220, id = 14260, offset = 51)
 }
 }

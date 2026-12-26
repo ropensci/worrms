@@ -15,11 +15,20 @@ wm_records_taxamatch(name, marine_only = TRUE, ...)
 \item{...}{named curl options. see \code{curl::curl_options}}
 }
 \value{
-A list of tibble's/data.frame's, one for each of the input names
+A list of tibbles, one per input name.
 }
 \description{
 Get records for one or more taxonomic name(s) using
 the TAXAMATCH fuzzy matching algorithm
+}
+\details{
+Each row describes the WoRMS record identified by \code{AphiaID}. The
+\code{scientificname}, \code{authority}, \code{status} and classification columns
+(\code{kingdom} through \code{genus}) describe that record.
+
+For a synonym, \code{valid_AphiaID}, \code{valid_name} and \code{valid_authority} identify
+the accepted name. Its classification can differ. To look up the accepted
+classification, pass \code{valid_AphiaID} to \code{\link[=wm_record]{wm_record()}}.
 }
 \note{
 there is no underscore method like other functions in this package

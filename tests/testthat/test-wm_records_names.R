@@ -9,6 +9,9 @@ test_that("wm_records_names", {
     expect_is(aa[[1]], "data.frame")
     expect_true(all(grepl("Coryphaena immaculata", aa[[1]]$scientificname)))
     expect_equal(NROW(aa[[1]]), 1)
+    expect_equal(aa[[1]]$status, "unaccepted")
+    expect_equal(aa[[1]]$valid_name, "Coryphaena hippurus")
+    expect_false(aa[[1]]$AphiaID == aa[[1]]$valid_AphiaID)
   })
 })
 

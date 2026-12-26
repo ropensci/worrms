@@ -2,22 +2,31 @@
 % Please edit documentation in R/wm_records_names.R
 \name{wm_records_names}
 \alias{wm_records_names}
-\title{Get records for one or more taxonomic name(s)}
+\title{Get records for one or more taxonomic names}
 \usage{
 wm_records_names(name, marine_only = TRUE, ...)
 }
 \arguments{
-\item{name}{(character) start date. required.}
+\item{name}{(character) one or more taxonomic names.}
 
 \item{marine_only}{(logical) marine only or not. default: \code{TRUE}}
 
 \item{...}{named curl options. see \code{curl::curl_options}}
 }
 \value{
-A list of tibble's/data.frame's, one for each of the input names
+A list of tibbles, one per input name.
 }
 \description{
-Get records for one or more taxonomic name(s)
+Get records for one or more taxonomic names
+}
+\details{
+Each row describes the WoRMS record identified by \code{AphiaID}. The
+\code{scientificname}, \code{authority}, \code{status} and classification columns
+(\code{kingdom} through \code{genus}) describe that record.
+
+For a synonym, \code{valid_AphiaID}, \code{valid_name} and \code{valid_authority} identify
+the accepted name. Its classification can differ. To look up the accepted
+classification, pass \code{valid_AphiaID} to \code{\link[=wm_record]{wm_record()}}.
 }
 \note{
 there is no underscore method like other functions in this package
@@ -27,5 +36,11 @@ as this is the plural version for \code{\link[=wm_records_name]{wm_records_name(
 \dontrun{
 wm_records_names(name = 'Leucophaeus scoresbii')
 wm_records_names(name = c('Leucophaeus scoresbii', 'Coryphaena'))
+
+# Compare the genus recorded for a synonym with its accepted genus.
+synonym <- wm_records_names("Gadus aeglefinus")[[1]]
+synonym$genus  # Gadus
+accepted <- wm_record(synonym$valid_AphiaID)
+accepted$genus  # Melanogrammus
 }
 }
