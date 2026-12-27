@@ -1,0 +1,22 @@
+http_interactions:
+- request:
+    method: GET
+    uri: https://www.marinespecies.org/rest/AphiaRecordsByMatchNames?marine_only=true&scientificnames%5B%5D=asdfs
+  response:
+    status: 204
+    headers:
+      status: 'HTTP/2 204 '
+    body:
+      raw_gzip: eJwBAAD//wAAAAE=
+  recorded_at: 2026-12-26 23:54:57
+- request:
+    method: GET
+    uri: https://www.marinespecies.org/rest/AphiaRecordsByMatchNames?marine_only=true&scientificnames%5B%5D=asdfs
+  response:
+    status: 204
+    headers:
+      status: 'HTTP/2 204 '
+    body:
+      raw_gzip: eJwBAAD//wAAAAE=
+  recorded_at: 2026-12-26 23:54:57
+recorded_with: VCR-vcr/2.1.0

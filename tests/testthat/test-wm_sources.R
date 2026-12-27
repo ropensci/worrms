@@ -17,7 +17,9 @@ test_that("wm_sources fails well", {
   skip_on_cran()
 
   expect_error(wm_sources(), "argument \"id\" is missing")
-  expect_error(wm_sources(55555), "\\(204\\) No Content")
+  vcr::use_cassette("wm_sources_error", {
+    expect_error(wm_sources(55555), "\\(204\\) No Content")
+  })
 })
 
 
@@ -38,5 +40,7 @@ test_that("wm_sources_ fails well", {
   skip_on_cran()
 
   expect_error(wm_sources_(), "use only one of")
-  expect_warning(wm_sources_(55555), "\\(204\\) No Content")
+  vcr::use_cassette("wm_sources_error", {
+    expect_warning(wm_sources_(55555), "\\(204\\) No Content")
+  })
 })

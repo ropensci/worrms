@@ -15,7 +15,9 @@ test_that("wm_common_id fails well", {
 
   expect_error(wm_common_id(), "argument \"id\" is missing")
   expect_error(wm_common_id("asdfafasdfs"), "id must be of class")
-  expect_error(wm_common_id(44444), "\\(204\\) No Content")
+  vcr::use_cassette("wm_common_id_error", {
+    expect_error(wm_common_id(44444), "\\(204\\) No Content")
+  })
 })
 
 
@@ -46,5 +48,7 @@ test_that("wm_common_id_ fails well", {
 
   expect_error(wm_common_id_(), "use only one of")
   expect_error(wm_common_id_("asdfafasdfs"), "id must be of class")
-  expect_warning(wm_common_id_(44444), "\\(204\\) No Content")
+  vcr::use_cassette("wm_common_id_error", {
+    expect_warning(wm_common_id_(44444), "\\(204\\) No Content")
+  })
 })

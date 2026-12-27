@@ -1,0 +1,13 @@
+http_interactions:
+- request:
+    method: GET
+    uri: https://www.marinespecies.org/rest/AphiaRecordsByDate?startdate=2025-03-17T13%3A23%3A35%2B00%3A00&enddate=2025-03-17T13%3A23%3A37%2B00%3A00&marine_only=true&offset=1
+  response:
+    status: 200
+    headers:
+      status: 'HTTP/2 200 '
+      content-type: application/json
+    body:
+      string: '[{"AphiaID":1390806,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1390806","scientificname":"Halolepadella","authority":"De Smet, 2015","status":"accepted","unacceptreason":null,"taxonRankID":180,"rank":"Genus","valid_AphiaID":1390806,"valid_name":"Halolepadella","valid_authority":"De Smet, 2015","parentNameUsageID":368542,"originalNameUsageID":null,"kingdom":"Animalia","phylum":"Rotifera","class":"Eurotatoria","order":"Ploima","family":"Lepadellidae","genus":"Halolepadella","citation":"Jersabek, C. D.; Segers H.; Leitner M. (2026). Rotifer World Catalog (RWC). Halolepadella De Smet, 2015. Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1390806 on 2026-12-27","lsid":"urn:lsid:marinespecies.org:taxname:1390806","isMarine":1,"isBrackish":null,"isFreshwater":null,"isTerrestrial":null,"isExtinct":0,"match_type":"exact","modified":"2025-03-17T13:23:36.070Z"},{"AphiaID":1794555,"url":"https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1794555","scientificname":"Allodicranophorus","authority":"De Smet, 2015","status":"accepted","unacceptreason":null,"taxonRankID":180,"rank":"Genus","valid_AphiaID":1794555,"valid_name":"Allodicranophorus","valid_authority":"De Smet, 2015","parentNameUsageID":134919,"originalNameUsageID":null,"kingdom":"Animalia","phylum":"Rotifera","class":"Eurotatoria","order":"Ploima","family":"Dicranophoridae","genus":"Allodicranophorus","citation":"Jersabek, C. D.; Segers H.; Leitner M. (2026). Rotifer World Catalog (RWC). Allodicranophorus De Smet, 2015. Accessed through: World Register of Marine Species at: https:\/\/www.marinespecies.org\/aphia.php?p=taxdetails&id=1794555 on 2026-12-27","lsid":"urn:lsid:marinespecies.org:taxname:1794555","isMarine":1,"isBrackish":null,"isFreshwater":null,"isTerrestrial":null,"isExtinct":null,"match_type":"exact","modified":"2025-03-17T13:23:36.070Z"}]'
+  recorded_at: 2026-12-26 23:54:14
+recorded_with: VCR-vcr/2.1.0

@@ -2,14 +2,14 @@ context("wm_records_date")
 
 test_that("wm_records_date - works", {
   skip_on_cran()
-  skip_if_net_down()
 
-  a_date <- format(Sys.Date() - 1, "%Y-%m-%dT%H:%M:%S+00:00")
-  aa <- wm_records_date(a_date)
-
-  expect_is(aa, "tbl_df")
-  expect_is(aa, "data.frame")
-  expect_true(all(grepl(format(Sys.Date(), "%Y"), aa$modified)))
+  vcr::use_cassette("wm_records_date", {
+    aa <- wm_records_date("2025-03-17T13:23:35+00:00", "2025-03-17T13:23:37+00:00")
+    expect_is(aa, "tbl_df")
+    expect_is(aa, "data.frame")
+    expect_setequal(aa$AphiaID, c(1390806, 1794555))
+    expect_true(all(startsWith(aa$modified, "2025-03-17T13:23:36")))
+  })
 })
 
 test_that("wm_records_date fails well", {

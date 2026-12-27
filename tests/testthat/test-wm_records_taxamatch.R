@@ -16,7 +16,9 @@ test_that("wm_records_taxamatch fails well", {
   skip_on_cran()
 
   expect_error(wm_records_taxamatch(), "argument \"name\" is missing")
-  expect_error(wm_records_taxamatch("asdfafasdfs"), "No Content")
+  vcr::use_cassette("wm_records_taxamatch_error", {
+    expect_error(wm_records_taxamatch("asdfafasdfs"), "No Content")
+  })
   expect_error(wm_records_taxamatch(5),
                "name must be of class character")
   expect_error(wm_records_taxamatch('Platanista gangetica', marine_only = 5),
@@ -26,6 +28,8 @@ test_that("wm_records_taxamatch fails well", {
 test_that("wm_records_taxamatch result length matches input", {
   skip_on_cran()
 
-  suppressWarnings(expect_equal(length(wm_records_taxamatch("asdfs", on_error = warning)), 1))
-  suppressWarnings(expect_equal(length(wm_records_taxamatch(c("asdfs", "qwerq"), on_error = warning)), 2))
+  vcr::use_cassette("wm_records_taxamatch_empty", {
+    suppressWarnings(expect_equal(length(wm_records_taxamatch("asdfs", on_error = warning)), 1))
+    suppressWarnings(expect_equal(length(wm_records_taxamatch(c("asdfs", "qwerq"), on_error = warning)), 2))
+  })
 })

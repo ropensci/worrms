@@ -15,7 +15,9 @@ test_that("wm_classification fails well", {
 
   expect_error(wm_classification(), "argument \"id\" is missing")
   expect_error(wm_classification("asdfafasdfs"), "id must be of class")
-  expect_error(wm_classification(23424234), "No Content")
+  vcr::use_cassette("wm_classification_error", {
+    expect_error(wm_classification(23424234), "No Content")
+  })
 })
 
 

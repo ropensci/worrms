@@ -14,7 +14,9 @@ test_that("wm_distribution fails well", {
 
   expect_error(wm_distribution(), "argument \"id\" is missing")
   expect_error(wm_distribution("asdfafasdfs"), "id must be of class")
-  expect_error(wm_distribution(44444), "\\(204\\) No Content")
+  vcr::use_cassette("wm_distribution_error", {
+    expect_error(wm_distribution(44444), "\\(204\\) No Content")
+  })
 })
 
 
@@ -42,5 +44,7 @@ test_that("wm_distribution_ fails well", {
 
   expect_error(wm_distribution_(), "use only one of")
   expect_error(wm_distribution_("asdfafasdfs"), "id must be of class")
-  expect_warning(wm_distribution_(44444), "\\(204\\) No Content")
+  vcr::use_cassette("wm_distribution_error", {
+    expect_warning(wm_distribution_(44444), "\\(204\\) No Content")
+  })
 })
