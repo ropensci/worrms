@@ -14,7 +14,9 @@ test_that("wm_id2name fails well", {
 
   expect_error(wm_id2name(), "argument \"id\" is missing")
   expect_error(wm_id2name("asdfafasdfs"), "id must be of class")
-  expect_error(wm_id2name(44444), "\\(204\\) No Content")
+  vcr::use_cassette("wm_id2name_error", {
+    expect_error(wm_id2name(44444), "\\(204\\) No Content")
+  })
 })
 
 
@@ -43,5 +45,7 @@ test_that("wm_id2name_ fails well", {
 
   expect_error(wm_id2name_(), "argument \"id\" is missing")
   expect_error(wm_id2name_("asdfafasdfs"), "id must be of class")
-  expect_warning(wm_id2name_(44444), "\\(204\\) No Content")
+  vcr::use_cassette("wm_id2name_error", {
+    expect_warning(wm_id2name_(44444), "\\(204\\) No Content")
+  })
 })

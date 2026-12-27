@@ -1,0 +1,12 @@
+http_interactions:
+- request:
+    method: GET
+    uri: https://www.marinespecies.org/rest/AphiaClassificationByAphiaID/23424234
+  response:
+    status: 204
+    headers:
+      status: 'HTTP/2 204 '
+    body:
+      raw_gzip: eJwBAAD//wAAAAE=
+  recorded_at: 2026-12-26 23:51:45
+recorded_with: VCR-vcr/2.1.0

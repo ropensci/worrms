@@ -26,6 +26,8 @@ test_that("wm_records_names fails well", {
 test_that("wm_records_names result length matches input", {
   skip_on_cran()
 
-  suppressWarnings(expect_equal(length(wm_records_names("asdfs", on_error = warning)), 1))
-  suppressWarnings(expect_equal(length(wm_records_names(c("asdfs", "qwerq"), on_error = warning)), 2))
+  vcr::use_cassette("wm_records_names_empty", {
+    suppressWarnings(expect_equal(length(wm_records_names("asdfs", on_error = warning)), 1))
+    suppressWarnings(expect_equal(length(wm_records_names(c("asdfs", "qwerq"), on_error = warning)), 2))
+  })
 })

@@ -42,7 +42,9 @@ test_that("wm_records_common fails well", {
 
   expect_error(wm_records_common(), "argument \"name\" is missing")
   expect_error(wm_records_common(55555), "name must be of class character")
-  expect_error(wm_records_common("asdfafasdfs"), "\\(204\\) No Content")
+  vcr::use_cassette("wm_records_common_error", {
+    expect_error(wm_records_common("asdfafasdfs"), "\\(204\\) No Content")
+  })
 })
 
 
@@ -67,5 +69,7 @@ test_that("wm_records_common_ fails well", {
 
   expect_error(wm_records_common_(), "argument \"name\" is missing")
   expect_error(wm_records_common_(55555), "name must be of class character")
-  expect_warning(wm_records_common_("asdfafasdfs"), "\\(204\\) No Content")
+  vcr::use_cassette("wm_records_common_error", {
+    expect_warning(wm_records_common_("asdfafasdfs"), "\\(204\\) No Content")
+  })
 })

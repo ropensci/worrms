@@ -19,7 +19,9 @@ test_that("wm_synonyms fails well", {
   skip_on_cran()
 
   expect_error(wm_synonyms(), "argument \"id\" is missing")
-  expect_error(wm_synonyms(55555), "\\(204\\) No Content")
+  vcr::use_cassette("wm_synonyms_error", {
+    expect_error(wm_synonyms(55555), "\\(204\\) No Content")
+  })
 })
 
 
@@ -41,5 +43,7 @@ test_that("wm_synonyms_ fails well", {
   skip_on_cran()
 
   expect_error(wm_synonyms_(), "use only one of")
-  expect_warning(wm_synonyms_(55555), "\\(204\\) No Content")
+  vcr::use_cassette("wm_synonyms_error", {
+    expect_warning(wm_synonyms_(55555), "\\(204\\) No Content")
+  })
 })
